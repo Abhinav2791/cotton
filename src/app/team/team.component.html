@@ -1,34 +1,96 @@
-<section>
-  <h1 class="title">Pillars of Our Team</h1>
+<section class="team-section">
   <div class="container">
-    <div class="row">
-      <!-- Card 1 -->
-      <div class="col-md-4 d-flex flex-column align-items-center user-card">
-        <div class="card border-0 text-center">
-          <img src="../../assets/teammembers/yrreddy.png" alt="Chairman Image" class="img-fluid card-image">
-          <div class="card-details">
-            <h1 style="text-transform: uppercase;">Rajewara Reddy</h1>
-            <h3>Chairman</h3>
-            <!-- <p>Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it old.</p> -->
+    <!-- Top: Header with Kicker, Heading, Subtitle & Arrows -->
+    <div class="team-header-wrapper d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 pb-2">
+      <div class="team-header-text">
+        <span class="kicker-badge">
+          <i class="fa-solid fa-user-doctor"></i> CLINICAL LEADERSHIP
+        </span>
+        <h2 class="headline-two-tone">
+          Meet Our <span class="accent">Expert Specialists</span>
+        </h2>
+        <p class="subtitle-text mb-0">
+          Our team of experienced pharmaceutical scientists, cleanroom directors, and quality auditors is here to guarantee unmatched purity in every medical batch.
+        </p>
+      </div>
+      <div class="team-nav-arrows d-none d-md-flex gap-2 pb-1">
+        <button class="btn-arrow-circle" aria-label="Previous" (click)="scrollCards(-1)">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="btn-arrow-circle" aria-label="Next" (click)="scrollCards(1)">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Below: Team Cards in a perfectly aligned row -->
+    <div class="row g-4 align-items-stretch" #cardsContainer>
+      <!-- Member 1 -->
+      <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+        <div class="doctor-card w-100">
+          <div class="doctor-avatar-circle">
+            <img src="../../assets/teammembers/member-director.svg" alt="Dr. Rajesh Wardhan" class="doctor-avatar-img">
           </div>
+          <h3 class="doctor-name">Dr. Rajesh Wardhan</h3>
+          <p class="doctor-specialty">Founder &amp; Managing Director</p>
+          <div class="doctor-exp">
+            <i class="fa-solid fa-award"></i> 25+ Years Experience
+          </div>
+          <a class="btn-pill-card">
+            View Profile <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="col-md-4 d-flex flex-column align-items-center user-card">
-        <div class="card border-0 text-center">
-          <img src="../../assets/teammembers/vice.png" alt="Managing Director Image" class="img-fluid card-image">
-          <div class="card-details">
-            <h1 style="text-transform: uppercase;">Sriram Reddy</h1>
-            <h3>Managing Director</h3>
-            <!-- <p>Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it old.</p> -->
+      <!-- Member 2 -->
+      <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+        <div class="doctor-card w-100">
+          <div class="doctor-avatar-circle">
+            <img src="../../assets/teammembers/member-cso.svg" alt="Dr. Ananya Sen" class="doctor-avatar-img">
           </div>
+          <h3 class="doctor-name">Dr. Ananya Sen</h3>
+          <p class="doctor-specialty">Chief Scientific Officer</p>
+          <div class="doctor-exp">
+            <i class="fa-solid fa-graduation-cap"></i> Ph.D. Biomaterials (16+ Yrs)
+          </div>
+          <a class="btn-pill-card">
+            View Profile <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Map Image -->
-      <div class="col-md-2 d-flex align-items-center justify-content-center map-container">
-        <img src="../../assets/maps/Map (1).png" alt="India Map" class="india-map">
+      <!-- Member 3 -->
+      <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+        <div class="doctor-card w-100">
+          <div class="doctor-avatar-circle">
+            <img src="../../assets/teammembers/member-vp.svg" alt="Rajesh Patel" class="doctor-avatar-img">
+          </div>
+          <h3 class="doctor-name">Rajesh Patel</h3>
+          <p class="doctor-specialty">VP, Cleanroom Automation</p>
+          <div class="doctor-exp">
+            <i class="fa-solid fa-microchip"></i> 18+ Years Experience
+          </div>
+          <a class="btn-pill-card">
+            View Profile <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Member 4 -->
+      <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+        <div class="doctor-card w-100">
+          <div class="doctor-avatar-circle">
+            <img src="../../assets/teammembers/member-qa.svg" alt="Dr. Priya Nambiar" class="doctor-avatar-img">
+          </div>
+          <h3 class="doctor-name">Dr. Priya Nambiar</h3>
+          <p class="doctor-specialty">Head of Regulatory Affairs</p>
+          <div class="doctor-exp">
+            <i class="fa-solid fa-shield-halved"></i> 14+ Years Experience
+          </div>
+          <a class="btn-pill-card">
+            View Profile <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
       </div>
     </div>
   </div>

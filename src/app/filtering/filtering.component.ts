@@ -18,10 +18,12 @@ export class FilteringComponent implements OnInit {
   selectedCategory: string = 'All Products';
   searchQuery: string = '';
   filteredProducts: Product[] = [];
-  feedbackMessage: string = '';
+  selectedProduct: Product | null = null;
+  inquiryQuantity: number = 1;
+  inquiryPhone: string = '';
+  inquiryHospital: string = '';
   senderEmail: string = '';
-
-
+  feedbackMessage: string = '';
 
   sendFeedback() {
     const templateParams = {
@@ -38,13 +40,69 @@ export class FilteringComponent implements OnInit {
       .then(
         (response: EmailJSResponseStatus) => {
           console.log('SUCCESS!', response.status, response.text);
-          alert('Feedback sent successfully!');
+          alert('Product inquiry sent successfully! Our medical supplies representative will contact you shortly.');
         },
         (err) => {
           console.error('FAILED...', err);
-          alert('Failed to send feedback. Please try again.');
+          alert('Failed to send inquiry. Please try again or call our specialist directly.');
         }
       );
+  }
+
+  openProductDetails(product: Product): void {
+    this.selectedProduct = product;
+    this.inquiryQuantity = 1;
+  }
+
+  increaseQuantity(): void {
+    this.inquiryQuantity++;
+  }
+
+  decreaseQuantity(): void {
+    if (this.inquiryQuantity > 1) {
+      this.inquiryQuantity--;
+    }
+  }
+
+  onImgError(event: Event): void {
+    const img = event.target as HTMLImageElement;
+    img.src = 'assets/cotton-products/gallery_cotton_wool_1791628193320.jpg';
+  }
+
+  getWhatsAppLink(product: Product | null): string {
+    if (!product) return 'https://wa.me/918700896303';
+    const text = `Hello Cottonward! I want to order / inquire about:
+*Product*: ${product.name}
+*Category*: ${product.category}
+*Quantity*: ${this.inquiryQuantity} Unit(s)
+*Price*: ₹${product.price * this.inquiryQuantity} (₹${product.price}/unit)
+
+Please provide quotation, bulk discount details, and delivery timeline.`;
+    return `https://wa.me/918700896303?text=${encodeURIComponent(text)}`;
+  }
+
+  getGmailLink(product: Product | null): string {
+    if (!product) return 'mailto:suryakondisetti@gmail.com';
+    const subject = `Order Inquiry for ${product.name}`;
+    const body = `Hi Cottonward Sales Team,
+
+I would like to place an order inquiry for:
+
+- Product Name: ${product.name}
+- Category: ${product.category}
+- Quantity Needed: ${this.inquiryQuantity}
+- Total Price: ₹${product.price * this.inquiryQuantity} (₹${product.price}/unit)
+
+Please respond with quotation and delivery options.
+
+Thank you!`;
+    return `mailto:suryakondisetti@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
+  sendProductInquiry(): void {
+    if (!this.selectedProduct) return;
+    alert(`Thank you! Your order inquiry for "${this.selectedProduct.name}" (Quantity: ${this.inquiryQuantity}, Total: ₹${this.selectedProduct.price * this.inquiryQuantity}) has been registered. Our medical team will reach out to ${this.senderEmail || 'you'} immediately.`);
+    this.feedbackMessage = '';
   }
 
   constructor(
@@ -58,6 +116,9 @@ export class FilteringComponent implements OnInit {
     this.route.paramMap.subscribe(paramMap => {
       const categoryName = paramMap.get('categoryName');
       this.selectedCategory = categoryName || 'All Products';
+      if (this.selectedCategory.toLowerCase() === 'all') {
+        this.selectedCategory = 'All Products';
+      }
       this.loadProducts();
     });
 

@@ -1,281 +1,224 @@
-/* Title styling */
-section .title {
-  padding: 7% 10% 0 10%;
-  font-size: 3.5rem;
-  color: #092A5E;
-  font-family: "Albert Sans", sans-serif;
-  font-weight: 600;
-  max-width: 600px;
-  line-height: 60px;
+.team-section {
+  padding: 80px 0 70px 0;
+  background-color: #fafcff;
+  position: relative;
+}
+
+.team-header-wrapper {
+  margin-bottom: 2.2rem;
+}
+
+.team-header-text {
+  max-width: 680px;
+}
+
+.headline-two-tone {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #092a5e;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.headline-two-tone .accent {
+  color: #0284c7;
+}
+
+.subtitle-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.98rem;
+  color: #64748b;
+  line-height: 1.65;
+}
+
+.kicker-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #0284c7;
+  background: rgba(2, 132, 199, 0.08);
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 14px;
+}
+
+.team-nav-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-arrow-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  color: #092a5e;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.btn-arrow-circle:hover {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+}
+
+/* Doctor / Specialist Card - Perfectly Aligned */
+.doctor-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #edf2f7;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+  padding: 32px 22px 26px 22px;
   text-align: center;
-}
-
-.user-card {
-  margin-top: 1rem;
-  /* Reduce top margin between cards */
-}
-
-.card {
-  background-color: transparent;
-  margin-bottom: 1rem;
-  margin-left: -50px;
-}
-
-.card {
-  max-width: 542px;
-  margin: 40px 0px 0 0;
-}
-
-.card-image {
-  border-radius: 10px;
-  height: 350px;
-  /* Adjust image height */
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
   width: 100%;
-  max-width: 300px;
+  height: 100%;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 36px rgba(2, 132, 199, 0.12);
+  border-color: #bae6fd;
+}
+
+/* Avatar Circle - Fixed Uniform Dimensions */
+.doctor-avatar-circle {
+  width: 120px;
+  height: 120px;
+  min-width: 120px;
+  min-height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #e0f2fe 0%, #bae6fd 100%);
+  border: 3.5px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(2, 132, 199, 0.16);
+  overflow: hidden;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.35s ease;
+  flex-shrink: 0;
+}
+
+.doctor-card:hover .doctor-avatar-circle {
+  transform: scale(1.06);
+}
+
+.doctor-avatar-img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
 }
 
-.card-details h1 {
-  font-size: 1.6rem;
-  /* Font size */
-  color: #092A5E;
-  font-weight: 600;
-  line-height: 30px;
-  font-family: "Albert Sans", sans-serif;
-}
-
-.card-details h3 {
-  font-size: 1rem;
-  color: #092A5E;
-  font-weight: 500;
-  font-family: "Albert Sans", sans-serif;
-}
-
-.card-details p {
-  font-size: 0.8rem;
-  color: #7A8DA1;
-  line-height: 1.4;
-  font-family: "Albert Sans", sans-serif;
-  max-width: 260px;
-  text-align: center;
-}
-
-/* Map styling */
-.map-container {
+/* Doctor Typography - Fixed Baselines for Exact Alignment */
+.doctor-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #092a5e;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+  min-height: 28px;
   display: flex;
-  justify-content: center;
   align-items: center;
-  margin-top: -1rem;
-  /* Adjust spacing between cards and map */
+  justify-content: center;
+  text-align: center;
+  width: 100%;
 }
 
-.india-map {
-  max-width: 868px;
-  height: auto;
-  opacity: 0.8;
-  margin: -15% 0 0 -41%;
+.doctor-specialty {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0284c7;
+  margin: 0 0 12px 0;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  line-height: 1.35;
 }
 
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  section .title {
-    font-size: 2.2rem;
-    padding: 10% 5% 0 5%;
-    line-height: 45px;
-  }
-
-  .card-image {
-    height: 200px;
-    max-width: 250px;
-  }
-
-  .card-details h1 {
-    font-size: 1.4rem;
-    text-align: center;
-  }
-
-  .card-details h3 {
-    font-size: 0.9rem;
-    text-align: center;
-  }
-
-  .card-details p {
-    font-size: 0.7rem;
-    text-align: center;
-  }
-
-  .map-container {
-    margin-top: 1rem;
-  }
-
-  .india-map {
-    max-width: 200px;
-    /* Adjusted for smaller screens */
-  }
+.doctor-exp {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #64748b;
+  min-height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 22px;
+  width: 100%;
 }
 
-@media (max-width: 480px) {
-  section .title {
-    font-size: 1.8rem;
-    padding: 15% 5% 0 5%;
-    line-height: 40px;
-  }
-
-  .card-image {
-    height: 150px;
-    max-width: 200px;
-  }
-
-  .card-details h1 {
-    font-size: 1.2rem;
-  }
-
-  .card-details h3 {
-    font-size: 0.8rem;
-  }
-
-  .card-details p {
-    font-size: 0.6rem;
-  }
-
-  .india-map {
-    max-width: 100%;
-  }
+.doctor-exp i {
+  color: #0284c7;
+  font-size: 0.85rem;
 }
 
-section {
-  margin: 40px 0 ;
+/* Pill Button on Card - Anchored at the Exact Bottom */
+.btn-pill-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f0f9ff;
+  color: #0284c7 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1.5px solid #bae6fd;
+  cursor: pointer;
+  text-decoration: none;
+  width: 100%;
+  margin-top: auto;
+  transition: all 0.25s ease;
 }
 
-/* Responsive adjustments */
-@media (max-width: 1024px) {
-  .card-image {
-    height: 220px;
-    max-width: 280px;
-  }
+.doctor-card:hover .btn-pill-card,
+.btn-pill-card:hover {
+  background: #0284c7;
+  color: #ffffff !important;
+  border-color: #0284c7;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+}
 
-  .card-details h1 {
-    font-size: 1.5rem;
-  }
-
-  .card-details h3 {
-    font-size: 0.9rem;
-  }
-
-  .card-details p {
-    font-size: 0.75rem;
-  }
-
-  .india-map {
-    max-width: 100%;
-    margin: 0; /* Center map on smaller screens */
+@media (max-width: 991px) {
+  .headline-two-tone {
+    font-size: 2.1rem;
   }
 }
 
 @media (max-width: 768px) {
-  section .title {
-    font-size: 2.2rem;
-    padding: 10% 5% 0 5%;
-    line-height: 45px;
+  .headline-two-tone {
+    font-size: 1.85rem;
   }
-
-  .card {
-    max-width: 90%;
-    margin: 0px;
-    align-items: center;
-
-  }
-
-  .card-image {
-    height: 200px;
-    max-width: 250px;
-  }
-
-  .card-details h1 {
-    font-size: 1.4rem;
-    text-align: center;
-  }
-
-  .card-details h3 {
-    font-size: 0.9rem;
-    text-align: center;
-  }
-
-  .card-details p {
-    font-size: 0.7rem;
-    text-align: center;
-  }
-
-  .map-container {
-    margin-top: 1rem;
-  }
-
-  .india-map {
-    max-width: 100%;
-    height: auto;
-    margin-top: 2rem; /* Position map below the cards */
-  }
-}
-
-@media (max-width: 480px) {
-  section .title {
-    font-size: 1.8rem;
-    padding: 15% 5% 0 5%;
-    line-height: 40px;
-  }
-
-  .user-card {
-    margin-bottom: 1rem;
-  }
-
-  .card-image {
-    height: 150px;
-    max-width: 200px;
-  }
-
-  .card-details h1 {
-    font-size: 1.2rem;
-  }
-
-  .card-details h3 {
-    font-size: 0.8rem;
-  }
-
-  .card-details p {
-    font-size: 0.6rem;
-  }
-
-  .india-map {
-    max-width: 100%;
-    margin: 0 auto; /* Center map on very small screens */
-  }
-}
-
-@media (max-width: 360px) {
-  section .title {
-    font-size: 1.5rem;
-    padding: 20% 5% 0 5%;
-    line-height: 35px;
-  }
-
-  .card-image {
-    height: 130px;
-    max-width: 180px;
-  }
-
-  .card-details h1 {
-    font-size: 1rem;
-  }
-
-  .card-details h3 {
-    font-size: 0.7rem;
-  }
-
-  .card-details p {
-    font-size: 0.5rem;
-  }
-
-  .india-map {
-    max-width: 100%;
+  .team-section {
+    padding: 50px 0;
   }
 }

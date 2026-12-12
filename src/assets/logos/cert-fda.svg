@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" width="100%" height="100%">
+  <rect width="200" height="90" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="45" cy="45" r="28" fill="#1e293b" />
+  <circle cx="45" cy="45" r="23" fill="none" stroke="#94a3b8" stroke-width="2" />
+  <text x="45" y="49" font-family="'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">FDA</text>
+  <text x="85" y="38" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#0f172a">FDA REGISTERED</text>
+  <text x="85" y="54" font-family="'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="600" fill="#64748b">GLOBAL COMPLIANCE</text>
+  <text x="85" y="67" font-family="'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="500" fill="#475569">EXPORTS READY</text>
+</svg>

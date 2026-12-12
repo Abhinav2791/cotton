@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="50%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#0891b2" />
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="rgba(45, 212, 191, 0.25)" />
+      <stop offset="100%" stop-color="rgba(6, 78, 59, 0)" />
+    </radialGradient>
+    <linearGradient id="labCoatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <linearGradient id="innerTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+    <linearGradient id="skinGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2c8a2" />
+      <stop offset="100%" stop-color="#dca57a" />
+    </linearGradient>
+    <filter id="shadow2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="480" rx="16" fill="url(#bgGrad2)" />
+  <rect width="400" height="480" rx="16" fill="url(#glow2)" />
+
+  <!-- Molecule / Laboratory Cleanroom Geometry -->
+  <circle cx="200" cy="180" r="145" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2" />
+  <circle cx="200" cy="180" r="175" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1.5" stroke-dasharray="8,8" />
+
+  <g filter="url(#shadow2)">
+    <!-- Lab Coat Shoulders -->
+    <path d="M 90 480 L 108 340 L 155 305 L 200 335 L 245 305 L 292 340 L 310 480 Z" fill="url(#labCoatGrad)" />
+
+    <!-- Lab Coat Lapels -->
+    <path d="M 135 320 L 170 430 L 195 430 L 160 310 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" />
+    <path d="M 265 320 L 230 430 L 205 430 L 240 310 Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" />
+
+    <!-- Inner Scrub / Blouse -->
+    <polygon points="170,310 200,355 230,310" fill="url(#innerTopGrad)" />
+
+    <!-- Stethoscope -->
+    <path d="M 160 330 Q 155 385 180 405 Q 190 415 195 410" fill="none" stroke="#334155" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 240 330 Q 245 385 220 405 Q 210 415 205 410" fill="none" stroke="#334155" stroke-width="4.5" stroke-linecap="round" />
+    <circle cx="200" cy="415" r="9" fill="#0284c7" stroke="#94a3b8" stroke-width="2" />
+
+    <!-- Neck -->
+    <path d="M 180 250 L 180 320 L 220 320 L 220 250 Z" fill="url(#skinGrad2)" />
+    <!-- Neck shadow -->
+    <ellipse cx="200" cy="256" rx="22" ry="9" fill="#be8556" opacity="0.5" />
+
+    <!-- Head / Face -->
+    <path d="M 148 185 C 148 120, 252 120, 252 185 C 252 245, 230 270, 200 270 C 170 270, 148 245, 148 185 Z" fill="url(#skinGrad2)" />
+
+    <!-- Ears -->
+    <ellipse cx="145" cy="190" rx="9" ry="15" fill="#dca57a" />
+    <ellipse cx="255" cy="190" rx="9" ry="15" fill="#dca57a" />
+    <circle cx="145" cy="195" r="3" fill="#fbbf24" />
+    <circle cx="255" cy="195" r="3" fill="#fbbf24" />
+
+    <!-- Professional Hair Style (Longer, Pulled Back Neat) -->
+    <path d="M 140 170 C 138 95, 170 85, 200 85 C 235 85, 262 95, 260 170 C 265 210, 268 250, 265 290 C 255 240, 245 200, 245 160 C 240 120, 220 105, 200 105 C 175 105, 160 120, 155 160 C 155 200, 145 240, 135 290 C 132 250, 135 210, 140 170 Z" fill="#2d1d16" />
+
+    <!-- Eyebrows -->
+    <path d="M 165 165 Q 178 159 188 165" fill="none" stroke="#3d271d" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 212 165 Q 222 159 235 165" fill="none" stroke="#3d271d" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="176" cy="177" rx="7.5" ry="5.5" fill="#fff" />
+    <circle cx="176" cy="177" r="4" fill="#382923" />
+    <circle cx="174.5" cy="175.5" r="1.5" fill="#fff" />
+
+    <ellipse cx="224" cy="177" rx="7.5" ry="5.5" fill="#fff" />
+    <circle cx="224" cy="177" r="4" fill="#382923" />
+    <circle cx="222.5" cy="175.5" r="1.5" fill="#fff" />
+
+    <!-- Nose -->
+    <path d="M 200 175 L 198 205 Q 200 209 204 206" fill="none" stroke="#ba8257" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Smile / Lips -->
+    <path d="M 186 230 Q 200 242 214 230" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 187 230 Q 200 236 213 230" fill="#f87171" opacity="0.7" />
+  </g>
+
+  <!-- Title Badge Banner at Bottom -->
+  <rect x="25" y="420" width="350" height="44" rx="8" fill="rgba(6, 78, 59, 0.9)" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+  <text x="200" y="440" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">DR. ANANYA SEN</text>
+  <text x="200" y="456" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#5eead4" text-anchor="middle">CHIEF SCIENTIFIC &amp; QUALITY OFFICER</text>
+</svg>

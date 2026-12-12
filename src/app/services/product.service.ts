@@ -7,126 +7,308 @@ import { Category } from '../models/category';
 })
 export class ProductService {
   private products: Product[] = [
+    // 1. Medical Earbuds & Swabs
+    {
+      id: 1,
+      name: "Sterile Medical Earbuds (100 Pcs)",
+      category: "Medical Earbuds & Swabs",
+      price: 65,
+      imageUrl: "assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg",
+      description: "Gamma-sterilized medical cotton buds with pure absorbent cotton tips and paper sticks."
+    },
+    {
+      id: 2,
+      name: "Double-Tipped Cotton Buds (Jar of 200)",
+      category: "Medical Earbuds & Swabs",
+      price: 95,
+      imageUrl: "assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg",
+      description: "100% pure cotton tipped applicators for clinic examination and hygiene."
+    },
+    {
+      id: 3,
+      name: "Sterile Wooden Applicator Swabs (6-Inch)",
+      category: "Medical Earbuds & Swabs",
+      price: 120,
+      imageUrl: "assets/cotton-products/wooden-applicator-swabs.jpg",
+      description: "Long wooden stem cotton swabs for clinical throat sampling and topical medication."
+    },
+    {
+      id: 4,
+      name: "Diagnostic Microbiology Swabs (Pack of 50)",
+      category: "Medical Earbuds & Swabs",
+      price: 180,
+      imageUrl: "assets/cotton-products/wooden-applicator-swabs.jpg",
+      description: "Individually wrapped sterile cotton swabs for laboratory specimen collection."
+    },
+    {
+      id: 5,
+      name: "Baby Safety Earbuds (Pouch of 100)",
+      category: "Medical Earbuds & Swabs",
+      price: 85,
+      imageUrl: "assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg",
+      description: "Bulb-shaped safety tips designed to prevent deep insertion for pediatric care."
+    },
+    {
+      id: 6,
+      name: "Alcohol Prep Swabs (Box of 200)",
+      category: "Medical Earbuds & Swabs",
+      price: 150,
+      imageUrl: "assets/cotton-products/alcohol-prep-swabs.jpg",
+      description: "Pre-saturated 70% Isopropyl Alcohol swab pads for aseptic skin preparation."
+    },
+    {
+      id: 7,
+      name: "Povidone-Iodine Swabsticks (25 Pcs)",
+      category: "Medical Earbuds & Swabs",
+      price: 210,
+      imageUrl: "assets/cotton-products/wooden-applicator-swabs.jpg",
+      description: "Antiseptic surgical scrub swabsticks for pre-operative patient skin prep."
+    },
+    {
+      id: 8,
+      name: "ENT Precision Pointed Cotton Swabs (100 Pcs)",
+      category: "Medical Earbuds & Swabs",
+      price: 110,
+      imageUrl: "assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg",
+      description: "Conical micro-tip cotton swabs for delicate ENT clinics and ophthalmology."
+    },
+    {
+      id: 9,
+      name: "Flexible Shaft Medical Buds (300 Pcs)",
+      category: "Medical Earbuds & Swabs",
+      price: 135,
+      imageUrl: "assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg",
+      description: "Hypoallergenic break-resistant cotton buds for general hospital ward usage."
+    },
+    {
+      id: 10,
+      name: "Long Stem Surgical Applicators (8-Inch)",
+      category: "Medical Earbuds & Swabs",
+      price: 175,
+      imageUrl: "assets/cotton-products/wooden-applicator-swabs.jpg",
+      description: "Sterile extra-long surgical cotton swabs for operating room wound care."
+    },
 
-    // Medical Instruments
+    // 2. Absorbent Cotton Rolls
+    {
+      id: 11,
+      name: "Hospital Absorbent Cotton Roll (500g IP)",
+      category: "Absorbent Cotton Rolls",
+      price: 260,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "100% natural virgin cotton wool, high absorbency, compliant with IP standards."
+    },
+    {
+      id: 12,
+      name: "Surgical Absorbent Cotton Roll (100g IP)",
+      category: "Absorbent Cotton Rolls",
+      price: 60,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "Sterilized bleached white cotton wool roll for surgical incisions and wound padding."
+    },
+    {
+      id: 13,
+      name: "Absorbent Cotton Wool IP (200g)",
+      category: "Absorbent Cotton Rolls",
+      price: 115,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "High liquid retention medical cotton for clinic dressing trays and minor surgery."
+    },
+    {
+      id: 14,
+      name: "Zig-Zag Pure Cotton Pleats (500g)",
+      category: "Absorbent Cotton Rolls",
+      price: 285,
+      imageUrl: "assets/cotton-products/zigzag-cotton-wool.jpg",
+      description: "Convenient accordion folded medical cotton for quick, lint-free dispensing."
+    },
+    {
+      id: 15,
+      name: "Zig-Zag Surgical Cotton Pleats (100g)",
+      category: "Absorbent Cotton Rolls",
+      price: 75,
+      imageUrl: "assets/cotton-products/zigzag-cotton-wool.jpg",
+      description: "Compact zigzag folded pure cotton wool for doctor consultation tables and OPD."
+    },
+    {
+      id: 16,
+      name: "Dental Cotton Rolls No. 2 (1000 Pcs)",
+      category: "Absorbent Cotton Rolls",
+      price: 340,
+      imageUrl: "assets/cotton-products/gallery_dental_rolls_1791628249725.jpg",
+      description: "Braided non-linting cylindrical absorbent cotton rolls for oral fluid isolation."
+    },
+    {
+      id: 17,
+      name: "Diagnostic Grade Cotton Roll (50g)",
+      category: "Absorbent Cotton Rolls",
+      price: 35,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "Pure bleached cotton wool for clinical diagnostic laboratories and specimen handling."
+    },
+    {
+      id: 18,
+      name: "Orthopedic Under-Cast Cotton Padding (15cm)",
+      category: "Absorbent Cotton Rolls",
+      price: 90,
+      imageUrl: "assets/cotton-products/cotton-crepe-bandage.jpg",
+      description: "Cushioning pure cotton padding for application beneath orthopedic plaster casts."
+    },
+    {
+      id: 19,
+      name: "Non-Sterile Clinic Cotton Wool (400g)",
+      category: "Absorbent Cotton Rolls",
+      price: 210,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "High-bulk bleached cotton wool for general clinic hygiene and patient care."
+    },
+    {
+      id: 20,
+      name: "Bulk Hospital Cotton Wool (1kg Pack)",
+      category: "Absorbent Cotton Rolls",
+      price: 490,
+      imageUrl: "assets/cotton-products/gallery_cotton_wool_1791628193320.jpg",
+      description: "Institutional jumbo pack of absorbent cotton wool for hospital surgical departments."
+    },
 
-    { "id": 1, "name": "Baby Warmer", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/baby warmer.png" },
-    { "id": 2, "name": "Blood Sample Mixer", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/blood sample mixer.png" },
-    { "id": 3, "name": "BP Machines Diamond Company", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/bp machines diamond company.png" },
-    { "id": 4, "name": "Electro Surgical Unit", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/electro surgical unit.png" },
-    { "id": 5, "name": "Erba Chem7", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/erba chem7.png" },
-    { "id": 6, "name": "Erba ECL 105", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/erba ecl 105.png" },
-    { "id": 7, "name": "H360-3", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/H360-3.png" },
-    { "id": 8, "name": "Infant Vein Finder", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/infant vein finder.png" },
-    { "id": 9, "name": "Infusion Pump", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/infusion pump.png" },
-    { "id": 10, "name": "Oxygen Concentrator", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/oxygen concentrator.png" },
-    { "id": 11, "name": "Patient Monitor", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/patient monitor.png" },
-    { "id": 12, "name": "Remi Centrifuge", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/remi centrifuge.png" },
-    { "id": 13, "name": "Steriliser", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/steriliser.png" },
-    { "id": 14, "name": "Syringe Pump", "category": "Medical Instruments", "price": 130, "imageUrl": "../../assets/yrreddygroup/medical instruments/500x500/syringe pump.png" },
+    // 3. Cotton Balls & Pre-Cut Pads
+    {
+      id: 21,
+      name: "Sterile Absorbent Cotton Balls (100 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 80,
+      imageUrl: "assets/cotton-products/gallery_cotton_balls_1791628235697.jpg",
+      description: "Uniform weight pure cotton balls, EO sterilized for antiseptic skin preparation."
+    },
+    {
+      id: 22,
+      name: "Clinic Cotton Balls Dispensary Pack (500 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 160,
+      imageUrl: "assets/cotton-products/gallery_cotton_balls_1791628235697.jpg",
+      description: "Soft fluffy pure white cotton balls for routine medical clean-up and dispensary use."
+    },
+    {
+      id: 23,
+      name: "Sterile Pre-Cut Cotton Eye Pads (50 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 220,
+      imageUrl: "assets/cotton-products/cotton-eye-pads.jpg",
+      description: "Ergonomic oval-shaped absorbent cotton eye dressings with sealed edges."
+    },
+    {
+      id: 24,
+      name: "Medical Wound Cleansing Rounds (80 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 95,
+      imageUrl: "assets/cotton-products/cotton-eye-pads.jpg",
+      description: "Stitched-edge dual-sided pure cotton pads for dermatology and topical disinfectant swab application."
+    },
+    {
+      id: 25,
+      name: "Dental Cotton Pellets Dispenser (3000 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 275,
+      imageUrl: "assets/cotton-products/gallery_dental_rolls_1791628249725.jpg",
+      description: "Miniature pre-rolled cotton pellets for endodontic cavity drying and medicament application."
+    },
+    {
+      id: 26,
+      name: "Antiseptic Skin Scrub Cotton Balls (50 Pouches)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 190,
+      imageUrl: "assets/cotton-products/gallery_cotton_balls_1791628235697.jpg",
+      description: "Dense medical grade cotton balls in individual blister packs for surgical aseptic scrub."
+    },
+    {
+      id: 27,
+      name: "Post-Op Heavy Cotton Dressing Pad (20 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 240,
+      imageUrl: "assets/cotton-products/cotton-eye-pads.jpg",
+      description: "Highly absorbent sterile cotton fluff pad enclosed in soft non-woven cover."
+    },
+    {
+      id: 28,
+      name: "Hemostatic Pure Cotton Pellets (100 Pcs)",
+      category: "Cotton Balls & Pre-Cut Pads",
+      price: 310,
+      imageUrl: "assets/cotton-products/gallery_dental_rolls_1791628249725.jpg",
+      description: "Fast-clotting sterile cotton pellets for minor surgical and dental bleeding control."
+    },
 
-    //healthcare furniture
-
-    { "id": 15, "name": "Bedside Locker", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/bed side locker.png" },
-    { "id": 16, "name": "Cardiac Table - Gear Model", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/cardiac table gear model.png" },
-    { "id": 17, "name": "Cardiac Table - Hydraulic Model", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/cardiac table hydraulic model.png" },
-    { "id": 18, "name": "Drug Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/drug trolley.png" },
-    { "id": 19, "name": "ECG Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/ecg torlley.png" },
-    { "id": 20, "name": "Examination Couch", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/examination couch own brand.png" },
-    { "id": 21, "name": "Hospital Footsteps", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/hospital single and double footstep.png" },
-    { "id": 22, "name": "ICU Beds", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/icu beds.png" },
-    { "id": 23, "name": "ICU Motorized Bed", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/icu motorized bed.png" },
-    { "id": 24, "name": "Instrument Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/instrument trolley.png" },
-    { "id": 25, "name": "Labour Table", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/labour table general bed.png" },
-    { "id": 26, "name": "Linen Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/lenin trolley.png" },
-    { "id": 27, "name": "Oxygen Cylinder Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/oxygen cylinder trolley.png" },
-    { "id": 28, "name": "Revolving Stool", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/revolving stool.png" },
-    { "id": 29, "name": "Saline Stand", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/saline stand.png" },
-    { "id": 30, "name": "Scrub Sink", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/srub slink.png" },
-    { "id": 31, "name": "Crash Cart Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/ss crash cart trolley.png" },
-    { "id": 32, "name": "Stretcher Trolley", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/stretcher trolley.png" },
-    { "id": 33, "name": "Visitor Stool", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/viditor stool.png" },
-    { "id": 34, "name": "Ward Beds", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/ward beds.png" },
-    { "id": 35, "name": "Wheelchair", "category": "Healthcare Furniture", "price": 130, "imageUrl": "../../assets/yrreddygroup/health care furniture/500x500/wheel cahir.png" },
-
-    //consumbles
-    { "id": 36, "name": "96 Deep Well Plate", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/96 deep well plate.png" },
-    { "id": 37, "name": "Adhesive for Removal", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/adhesive for the removal.png" },
-    { "id": 38, "name": "Bandages", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/bandages.png" },
-    { "id": 39, "name": "Breathing Circuits", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/breathing circuits.png" },
-    { "id": 40, "name": "Catheter Set", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/catheter set.png" },
-    { "id": 41, "name": "Chemical Cleaner", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/chemical cleaner.png" },
-    { "id": 42, "name": "Clamps", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/clamps.png" },
-    { "id": 43, "name": "Crystalloid Solution", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/crystalloid solution.png" },
-    { "id": 44, "name": "Dental Chair Accessories", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/dental chair accessories.png" },
-    { "id": 45, "name": "Dental Floss", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/dental floss.png" },
-    { "id": 46, "name": "Dental Hygiene Kits", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/dental hygiens kits.png" },
-    { "id": 47, "name": "Disposable Sampling Tube", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/disposable sampling tube.png" },
-    { "id": 48, "name": "Electrode", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/electrode.png" },
-    { "id": 49, "name": "Electroporation Cuvettes", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/electroporation cuvettes.png" },
-    { "id": 50, "name": "Epidural Kits", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/epidural kits.png" },
-    { "id": 51, "name": "Forceps", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/forceps.png" },
-    { "id": 52, "name": "Gauze", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/gauze.png" },
-    { "id": 53, "name": "Hospital Tray", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/hospital tray.png" },
-    { "id": 54, "name": "Hyperinflation Bags", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/hyperinfaltion bags.png" },
-    { "id": 55, "name": "Injection Needles", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/injection needles.png" },
-    { "id": 56, "name": "Irrigation Trays", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/irrigation trays.png" },
-    { "id": 57, "name": "IV Bags", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/iv bags.png" },
-    { "id": 58, "name": "IV Infusion Set", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/iv infusion set.png" },
-    { "id": 59, "name": "Laparoscopic Instruments", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/laparoscopic instruments.png" },
-    { "id": 60, "name": "LMAs", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/LMAS.png" },
-    { "id": 61, "name": "Masks", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/masks.png" },
-    { "id": 62, "name": "Medical Laboratory Supply", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/medical laboratory supply.png" },
-    { "id": 63, "name": "Medical Scales", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/medical scales.png" },
-    { "id": 64, "name": "Microtainers", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/microtainers.png" },
-    { "id": 65, "name": "Monitor Set", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/monitor set.png" },
-    { "id": 66, "name": "Plastic Foil", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/platic foil.png" },
-    { "id": 67, "name": "Rapid Antigen Test", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/rapid antigen test.png" },
-    { "id": 68, "name": "Scissors", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/scissors.png" },
-    { "id": 69, "name": "Staples", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/staples.png" },
-    { "id": 70, "name": "Stethoscopes", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/stethoscopes.png" },
-    { "id": 71, "name": "Suction", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/suction.png" },
-    { "id": 72, "name": "Suctioning Catheters", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/suctioning catheters.png" },
-    { "id": 73, "name": "Surgical Bales", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/surgical bales.png" },
-    { "id": 74, "name": "Surgical Tools", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/surgical tools.png" },
-    { "id": 75, "name": "Syringes", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/syringes.png" },
-    { "id": 76, "name": "Tape", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/tape.png" },
-    { "id": 77, "name": "Tooth Whitening Trays", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/tooth whitening trays.png" },
-    { "id": 78, "name": "Tourniquets", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/tourniquets.png" },
-    { "id": 79, "name": "Undiluted Disinfectant", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/undiluted disinfectant.png" },
-    { "id": 80, "name": "Wound Evacuators", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/wound evacuators.png" },
-    { "id": 81, "name": "Yankauers", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/consumbles/500x500/yankauers.png" },
-    { "id": 82, "name": "BMW Bins", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/bmw bins.png" },
-    { "id": 83, "name": "Garbage Bags", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/garbagebags.png" },
-    { "id": 84, "name": "Hypodermic Needles", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/hypodermic needles.png" },
-    { "id": 85, "name": "Infusion Disposals", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/infusion disposals.png" },
-    { "id": 86, "name": "Minor Procedure Sets", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/minor procedure sets.png" },
-    { "id": 87, "name": "Paper Rolls", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/paper rolls.png" },
-    { "id": 88, "name": "Plastic Protective Apparel", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/plastic protective apparel.png" },
-    { "id": 89, "name": "Plastic Scissors", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/plastic scissors.png" },
-    { "id": 90, "name": "Plastic Sponge Holder", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/platic sponge holder.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Consumables and disposable", "price": 130, "imageUrl": "../../assets/yrreddygroup/disposals/500x500/surgical medical handgloves.png" },
-
-
-    //Dental
-
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/ Intraoral Camera.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/air compressor.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/Built-in Curing Lights.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/Dental Chair.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/dental stool_.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/high and low hand pieces.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/teeth whitening unit.png" },
-    { "id": 91, "name": "Surgical Medical Hand Gloves", "category": "Dental", "price": 130, "imageUrl": "../../assets/yrreddygroup/500x500 (1)/Ultrasonic Scaler.png" },
-
+    // 4. Surgical Cotton & Gauze
+    {
+      id: 29,
+      name: "Sterile Gauze Swabs 10x10cm (12-Ply, 100 Pcs)",
+      category: "Surgical Cotton & Gauze",
+      price: 195,
+      imageUrl: "assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg",
+      description: "100% woven medical cotton gauze sponges with tucked-in edges to prevent loose threads."
+    },
+    {
+      id: 30,
+      name: "Hospital Cotton Gauze Than Roll (100m)",
+      category: "Surgical Cotton & Gauze",
+      price: 850,
+      imageUrl: "assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg",
+      description: "Hospital standard bleached white cotton gauze fabric for custom surgical dressings."
+    },
+    {
+      id: 31,
+      name: "Cotton Crepe Bandage (10cm x 4m)",
+      category: "Surgical Cotton & Gauze",
+      price: 85,
+      imageUrl: "assets/cotton-products/cotton-crepe-bandage.jpg",
+      description: "Heavy-duty pure woven cotton elastic support bandage with finished edges."
+    },
+    {
+      id: 32,
+      name: "Cotton Crepe Bandage (15cm x 4m)",
+      category: "Surgical Cotton & Gauze",
+      price: 110,
+      imageUrl: "assets/cotton-products/cotton-crepe-bandage.jpg",
+      description: "Wide cotton compression bandage providing optimal joint support and post-trauma care."
+    },
+    {
+      id: 33,
+      name: "X-Ray Detectable Cotton Sponges (50 Pcs)",
+      category: "Surgical Cotton & Gauze",
+      price: 320,
+      imageUrl: "assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg",
+      description: "Radio-opaque barium sulfate thread embedded in surgical cotton gauze for OT safety."
+    },
+    {
+      id: 34,
+      name: "Laparotomy Abdominal Cotton Swab (30x30cm)",
+      category: "Surgical Cotton & Gauze",
+      price: 420,
+      imageUrl: "assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg",
+      description: "Pre-washed 100% cotton abdominal swab with blue loop for deep surgical cavity absorbency."
+    },
+    {
+      id: 35,
+      name: "Rolled Cotton Gauze Bandages (Pack of 12)",
+      category: "Surgical Cotton & Gauze",
+      price: 140,
+      imageUrl: "assets/cotton-products/cotton-crepe-bandage.jpg",
+      description: "Individually wrapped pure cotton roller bandages for primary wound dressing retention."
+    },
+    {
+      id: 36,
+      name: "Cotton Tubular Stockinette (10cm x 20m)",
+      category: "Surgical Cotton & Gauze",
+      price: 380,
+      imageUrl: "assets/cotton-products/cotton-crepe-bandage.jpg",
+      description: "Seamless 100% cotton knit tubular bandage for under-cast protection and skin coverage."
+    }
   ];
 
-
   private categories: Category[] = [
-    { name: 'Medical Instruments' },
-    { name: 'Healthcare Furniture' },
-    { name: 'Consumables and disposable' },
-    { name: 'Dental' }
+    { name: 'Medical Earbuds & Swabs' },
+    { name: 'Absorbent Cotton Rolls' },
+    { name: 'Cotton Balls & Pre-Cut Pads' },
+    { name: 'Surgical Cotton & Gauze' }
   ];
 
   getProducts(): Product[] {
@@ -137,7 +319,6 @@ export class ProductService {
     return this.categories;
   }
 
-
   sortProductsByPrice(order: 'asc' | 'desc'): Product[] {
     return this.products.sort((a, b) => {
       if (order === 'asc') {
@@ -147,10 +328,12 @@ export class ProductService {
       }
     });
   }
+
   filterProductsByCategory(category: string): Product[] {
-    if (category === 'All Products') {
+    if (!category || category === 'All Products' || category.toLowerCase() === 'all') {
       return this.products;
     }
-    return this.products.filter(product => product.category === category);
+    return this.products.filter(product => product.category.toLowerCase() === category.toLowerCase());
   }
 }
+

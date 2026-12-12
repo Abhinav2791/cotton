@@ -6,34 +6,37 @@
     </button>
     <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
       <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Y R Reddy Group</h5>
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Cottonward Group</h5>
         <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <div class="offcanvas-body">
-        <img src="../../assets/favicon.png" alt="logo" class="logo">
+        <a routerLink="/welcome" style="display: inline-block; text-decoration: none;">
+          <img src="assets/cottonward-logo.svg" alt="Cottonward Logo" class="logo"
+            style="max-height: 52px; width: auto; cursor: pointer;">
+        </a>
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item" [ngClass]="{'active': isActive('/construction')}" (click)="closeOffcanvas()">
-            <a routerLink="/construction" routerLinkActive="active">
-              <img [src]="getImageSource('/construction')" alt="Construction">
-              <span class="nav-link">Construction</span>
+          <li class="nav-item" [ngClass]="{'active': isActive('/medicalcotton')}" (click)="closeOffcanvas()">
+            <a routerLink="/medicalcotton" routerLinkActive="active">
+              <img [src]="getImageSource('/medicalcotton')" alt="Medical Cotton">
+              <span class="nav-link">Medical Cotton</span>
             </a>
           </li>
-          <li class="nav-item" [ngClass]="{'active': isActive('/interior')}" (click)="closeOffcanvas()">
-            <a routerLink="/interior" routerLinkActive="active">
-              <img [src]="getImageSource('/interior')" alt="Interior">
-              <span class="nav-link">Interior</span>
+          <li class="nav-item" [ngClass]="{'active': isActive('/earbuds')}" (click)="closeOffcanvas()">
+            <a routerLink="/earbuds" routerLinkActive="active">
+              <img [src]="getImageSource('/earbuds')" alt="Earbuds & Swabs">
+              <span class="nav-link">Earbuds & Swabs</span>
             </a>
           </li>
           <li class="nav-item" [ngClass]="{'active': isActive('/medical')}" (click)="closeOffcanvas()">
             <a routerLink="/medical" routerLinkActive="active">
-              <img [src]="getImageSource('/medical')" alt="Medical">
-              <span class="nav-link">Medical</span>
+              <img [src]="getImageSource('/medical')" alt="Surgical Supplies">
+              <span class="nav-link">Surgical Supplies</span>
             </a>
           </li>
           <li class="nav-item" [ngClass]="{'active': isActive('/farms')}" (click)="closeOffcanvas()">
             <a routerLink="/farms" routerLinkActive="active">
-              <img [src]="getImageSource('/farms')" alt="Farms">
-              <span class="nav-link">Farms</span>
+              <img [src]="getImageSource('/farms')" alt="Cotton Farms">
+              <span class="nav-link">Cotton Farms</span>
             </a>
           </li>
         </ul>

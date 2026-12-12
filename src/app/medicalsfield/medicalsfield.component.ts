@@ -9,10 +9,10 @@ import { Router } from '@angular/router';
 export class MedicalsfieldComponent {
   currentIndex = 0;
   categories = [
-    { name: 'Medical Instruments', image: '../../assets/detailsmedical/Medical-Equipment.png' },
-    { name: 'Healthcare Furniture', image: '../../assets/detailsmedical/Hospital-Furniture.png' },
-    { name: 'Consumables and Disposable', image: '../../assets/detailsmedical/Cosumables.png' },
-    { name: 'Dental', image: '../../assets/detailsmedical/Dental-Equipment.png' }
+    { name: 'Medical Earbuds & Swabs', image: '../../assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg' },
+    { name: 'Absorbent Cotton Rolls', image: '../../assets/cotton-products/gallery_cotton_wool_1791628193320.jpg' },
+    { name: 'Cotton Balls & Pre-Cut Pads', image: '../../assets/cotton-products/gallery_cotton_balls_1791628235697.jpg' },
+    { name: 'Surgical Cotton & Gauze', image: '../../assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg' }
   ];
 
   constructor(private router: Router) {}

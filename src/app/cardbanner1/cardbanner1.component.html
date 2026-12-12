@@ -1,43 +1,53 @@
 <section>
   <div class="hero">
     <div class="hero-section">
-      <h1>We spend one-third of our life at work</h1>
-      <p>Our open, positive, and proactive approach helps us find ways to align your work environment
-        with the culture and attitude you and your team aspire to and want to project.</p>
+      <span class="kicker-badge" style="background: rgba(255, 255, 255, 0.2); color: #ffffff; margin-bottom: 12px;">
+        <i class="fa-solid fa-sparkles"></i> 100% PURE &amp; STERILE
+      </span>
+      <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 3rem; font-weight: 700; line-height: 1.2;">
+        Purity, Softness &amp; <br>
+        <span style="color: #7dd3fc;">Maximum Absorbency</span>
+      </h1>
+      <p
+        style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1rem; color: rgba(255, 255, 255, 0.9); max-width: 55%; padding-top: 10px; line-height: 1.6;">
+        Engineered for surgical theaters, hospitals, and outpatient care. Our medical cotton wool is 100% natural,
+        lint-free, and bleached without optical brightening agents to ensure complete bio-safety.
+      </p>
 
       <div class="buttons1">
         <input type="checkbox" id="switch" (change)="toggleCategory($event)" />
         <label for="switch">
-          <span class="left-text">Commercial</span>
-          <span class="right-text">Residential</span>
+          <span class="left-text">Hospital Rolls</span>
+          <span class="right-text">Clinic Pleats</span>
         </label>
       </div>
     </div>
   </div>
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-4 g-4">
-      <div class="col" *ngFor="let card of getVisibleCards(); let i = index">
-        <div class="card" [ngClass]="card.class">
-          <h1>{{ card.title }}</h1>
-          <div class="buttons">
-            <!-- <button *ngIf="card.showExplore">{{ card.button }} <i class="fa-solid fa-arrow-right"></i></button> -->
+  <div class="container" style="position: relative; margin-top: -15%; z-index: 5;">
+    <div class="carousel-wrapper" style="position: relative; height: 51vh;">
+      <button class="nav-arrow left-arrow" (click)="prev()" [disabled]="isPrevDisabled()">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="row row-cols-1 row-cols-md-4 g-4" style="height: 100%; margin: 0;">
+        <!-- Display only visible cards based on the current index -->
+        <div class="col" *ngFor="let card of getVisibleCards(); let i = index" style="height: 100%;">
+          <div class="card" [ngClass]="card.class" style="height: 100%;">
+            <h1>{{ card.title }}</h1>
+            <div class="buttons" style="padding: 0 30px 30px 30px;">
+              <a routerLink="/category/all" class="btn-pill-primary"
+                style="padding: 10px 20px; font-size: 0.84rem; width: 100%; justify-content: center;">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-    <div class="users4">
-      <button class="arrow left-arrow" (click)="prev()" [disabled]="isPrevDisabled()">←</button>
-      <div class="scroll-bar-container">
-        <div class="scroll-bar-track">
-          <div
-            class="scroll-bar-thumb"
-            [ngStyle]="{ left: (currentIndex / (getCurrentCards().length - 4)) * 100 + '%' }"
-            (mousedown)="startDrag()"
-          ></div>
-        </div>
-      </div>
-      <button class="arrow right-arrow" (click)="next()" [disabled]="isNextDisabled()">→</button>
+
+      <button class="nav-arrow right-arrow" (click)="next()" [disabled]="isNextDisabled()">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
     </div>
   </div>
 </section>

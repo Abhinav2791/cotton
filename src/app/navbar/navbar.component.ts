@@ -1,16 +1,18 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, AfterViewInit, OnDestroy, ElementRef } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
+import gsap from 'gsap';
 
 @Component({
   selector: 'app-navbar',
   templateUrl: './navbar.component.html',
   styleUrls: ['./navbar.component.css']
 })
-export class NavbarComponent implements OnInit {
+export class NavbarComponent implements OnInit, AfterViewInit, OnDestroy {
   currentRoute: string = '';
+  private ctx: gsap.Context | null = null;
 
-  constructor(private router: Router) {}
+  constructor(private router: Router, private el: ElementRef) { }
 
   ngOnInit(): void {
     // Initialize the current route
@@ -25,6 +27,33 @@ export class NavbarComponent implements OnInit {
       });
   }
 
+  ngAfterViewInit(): void {
+    this.ctx = gsap.context(() => {
+      gsap.from('.logo', {
+        opacity: 0,
+        x: -20,
+        duration: 0.8,
+        ease: 'power2.out',
+        delay: 0.2
+      });
+
+      gsap.from('.nav-item', {
+        opacity: 0,
+        y: -15,
+        duration: 0.6,
+        stagger: 0.08,
+        ease: 'power2.out',
+        delay: 0.3
+      });
+    }, this.el.nativeElement);
+  }
+
+  ngOnDestroy(): void {
+    if (this.ctx) {
+      this.ctx.revert();
+    }
+  }
+
   isActive(route: string): boolean {
     return this.currentRoute === route;
   }
@@ -32,29 +61,29 @@ export class NavbarComponent implements OnInit {
   getImageSource(route: string): string {
     if (this.isActive(route)) {
       switch (route) {
-        case '/construction':
-          return '../../assets/building1.png';
-        case '/interior':
-          return '../../assets/furniture.png';
+        case '/medicalcotton':
+          return 'assets/cotton-roll-active.png';
+        case '/earbuds':
+          return 'assets/cotton-earbud-active.png';
         case '/medical':
-          return '../../assets/cardiogram1.png';
+          return 'assets/cotton-surgical-active.png';
         case '/farms':
-          return '../../assets/house.png';
+          return 'assets/cotton-farm-active.png';
         default:
-          return '../../assets/default.png';
+          return 'assets/cotton-roll-active.png';
       }
     } else {
       switch (route) {
-        case '/construction':
-          return '../../assets/building.png';
-        case '/interior':
-          return '../../assets/furniture (1).png';
+        case '/medicalcotton':
+          return 'assets/cotton-roll.png';
+        case '/earbuds':
+          return 'assets/cotton-earbud.png';
         case '/medical':
-          return '../../assets/cardiogram.png';
+          return 'assets/cotton-surgical.png';
         case '/farms':
-          return '../../assets/house (1).png';
+          return 'assets/cotton-farm.png';
         default:
-          return '../../assets/default.png';
+          return 'assets/cotton-roll.png';
       }
     }
   }

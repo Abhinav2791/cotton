@@ -1,65 +1,66 @@
-/* Default State for the images */
+﻿/* Default State for the images */
 .nav-item img {
   object-fit: contain;
-  max-width: 32%;
-  margin: 30px 0px 5px 0px;
-  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  max-width: 42px;
+  height: 42px;
+  margin: 22px 0px 4px 0px;
+  transition: transform 0.25s ease-in-out, background-color 0.25s ease-in-out;
 }
 
 /* Hover Effect */
 .nav-item:hover img {
-  transform: scale(1.1);
-  border-radius: 5px;
+  transform: scale(1.08);
+  border-radius: 8px;
   background-color: #092A5E;
-  padding: 4px;
+  padding: 5px;
 }
 
 /* Active State Styling */
 .nav-item.active img {
-  transform: scale(1.1);
-  border-radius: 5px;
+  transform: scale(1.08);
+  border-radius: 8px;
   background-color: #092A5E;
-  padding: 4px;
+  padding: 5px;
 }
 
 /* Change Image on Active Link */
 .nav-item:nth-child(1).active img {
-  content: url('../../assets/building1.png');
+  content: url('../../assets/icons/cotton-roll-active.png');
 }
 
 .nav-item:nth-child(2).active img {
-  content: url('../../assets/furniture.png');
+  content: url('../../assets/icons/cotton-earbud-active.png');
 }
 
 .nav-item:nth-child(3).active img {
-  content: url('../../assets/cardiogram1.png');
+  content: url('../../assets/icons/cotton-surgical-active.png');
 }
 
 .nav-item:nth-child(4).active img {
-  content: url('../../assets/house.png');
+  content: url('../../assets/icons/cotton-farm-active.png');
 }
 
 /* Dynamic Image Changes on Hover */
 .nav-item:nth-child(1):hover img {
-  content: url('../../assets/building1.png');
+  content: url('../../assets/icons/cotton-roll-active.png');
   background-color: #092A5E;
   padding: 4px;
 }
 
 .nav-item:nth-child(2):hover img {
-  content: url('../../assets/furniture.png');
+  content: url('../../assets/icons/cotton-earbud-active.png');
   background-color: #092A5E;
   padding: 4px;
 }
 
 .nav-item:nth-child(3):hover img {
-  content: url('../../assets/cardiogram1.png');
+  content: url('../../assets/icons/cotton-surgical-active.png');
   background-color: #092A5E;
   padding: 4px;
 }
 
 .nav-item:nth-child(4):hover img {
-  content: url('../../assets/house.png');
+  content: url('../../assets/icons/cotton-farm-active.png');
   background-color: #092A5E;
   padding: 4px;
 }
@@ -86,6 +87,7 @@
   z-index: 1;
   max-width: 98%;
   left: 0.5%;
+  pointer-events: none;
 }
 
 /* Background Image in Offcanvas */
@@ -102,6 +104,7 @@
   z-index: 2;
   margin-left: -11px;
   margin-top: 20px;
+  pointer-events: none;
 }
 
 .offcanvas-body .navbar-nav {
@@ -118,33 +121,57 @@
   max-width: 15%;
   z-index: 1;
   margin: 1px 0 0 -2.1%;
-
 }
 
 /* Navbar Item Styling */
 .navbar-nav {
-  max-width: 500px;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 28px !important;
+  max-width: 540px;
   margin: 0 auto; /* Center align nav items */
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* Navbar Item Links */
 .nav-item a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   color: #092A5E;
-  font-family: "Albert Sans", sans-serif;
-  font-size: 0.8rem;
-  font-weight: 500;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
   text-decoration: none;
+  letter-spacing: -0.15px;
+  gap: 4px;
+}
+
+.nav-item .nav-link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0 4px;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 /* Navbar Fixed Position */
 .navbar {
   position: fixed;
   background-color: transparent;
-  z-index: 1;
+  z-index: 1000;
   width: 100%;
 }
 
-.logo{
+.logo {
   max-width: 100%;
   height: 200px;
   padding: 10px 0 0 0;
@@ -172,24 +199,26 @@
   }
 
   .nav-item img {
-    max-width: 25%;
+    max-width: 28px;
+    height: 28px;
   }
 
   .offcanvas-body {
     padding: 15px;
   }
-
 }
+
 @media (max-width: 768px) {
   .navbar-toggler {
     margin-left: auto;
   }
-  .navbar{
+  .navbar {
     position: fixed;
     background-color: #fff;
     box-shadow: 2px 2px 4px #edebeb !important;
   }
 }
+
 /* Medium Screens */
 @media (max-width: 768px) {
   .navbar-nav {
@@ -202,7 +231,8 @@
   }
 
   .nav-item img {
-    max-width: 50%;
+    max-width: 32px;
+    height: 32px;
   }
 
   .offcanvas-body {
@@ -228,7 +258,6 @@
   }
 }
 
-
 /* Extra Small Devices (Phones) */
 @media (max-width: 576px) {
   .container-fluid .logo {
@@ -239,7 +268,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    overflow-x: hidden; /* Prevent nav horizontal scroll */
+    overflow-x: hidden;
     margin: 0;
     padding: 0;
     left: -10%;
@@ -252,7 +281,8 @@
   }
 
   .nav-item img {
-    max-width: 24%;
+    max-width: 26px;
+    height: 26px;
     margin: 12px 26px;
   }
 
@@ -275,3 +305,4 @@
     display: none;
   }
 }
+

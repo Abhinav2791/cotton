@@ -1,19 +1,18 @@
 <section>
   <div class="users">
     <div class="gallery">
-      <h1>Our Project</h1>
-      <h1>Gallery</h1>
+      <h1>Our Production</h1>
+      <h1>& Quality Gallery</h1>
     </div>
     <div>
-      <!-- <a href="#">View all</a> -->
+
     </div>
   </div>
 
   <div class="container">
     <div class="row">
-      <!-- Display 3 cards at a time in a single row -->
-      <div
-        *ngFor="let image of galleryImages.slice(currentIndex, currentIndex + 3); let i = index"
+
+      <div *ngFor="let image of galleryImages.slice(currentIndex, currentIndex + 3); let i = index"
         class="col-md-4 card-container">
         <div class="card">
           <img [src]="image.src" alt="Project Image">
@@ -21,17 +20,14 @@
             <h2>{{ image.title }}</h2>
           </div>
 
-          <!-- Left arrow on the first card -->
-          <button *ngIf="i === 0"
-                  class="arrow left-arrow"
-                  (click)="prev()"
-                  [disabled]="isPrevDisabled()">←</button>
+          <button *ngIf="i === 0" class="arrow left-arrow" (click)="prev()" [disabled]="isPrevDisabled()">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
 
-          <!-- Right arrow on the third card -->
-          <button *ngIf="i === 2"
-                  class="arrow right-arrow"
-                  (click)="next()"
-                  [disabled]="isNextDisabled()">→</button>
+
+          <button *ngIf="i === 2" class="arrow right-arrow" (click)="next()" [disabled]="isNextDisabled()">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
         </div>
       </div>
     </div>

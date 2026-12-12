@@ -1,61 +1,204 @@
-.hero{
-  background-image: url("../../assets/banner/banner5.png");
+.hero {
+  background-image: url("../../assets/banner/image3.png");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-  height: 95vh;
+  min-height: 95vh;
   max-width: 100%;
   margin: 20px 20px;
   border-radius: 30px;
-
   background-attachment: fixed;
+  display: flex;
+  align-items: center;
 }
 
-
-.hero-content{
-  max-width: 58%;
-  padding: 20% 10%;
+.hero-content {
+  max-width: 62%;
+  padding: 12% 8% 8% 8%;
 }
 
-.hero h1{
-  font-size: 4rem;
-  color: #fff;
-  font-family: "Albert Sans", sans-serif;
-  font-weight: 800;
-  padding: 10px 0px 30px 0px;
-  line-height: 80px;
-  filter: drop-shadow(0.5px 0.5px 1px #fff);
+.kicker-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #0284c7;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+  backdrop-filter: blur(8px);
 }
 
+.hero-title {
+  font-size: 3.4rem;
+  color: #092a5e;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero-title .accent {
+  color: #0284c7;
+}
+
+.hero-description {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #334155;
+  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 28px;
+  max-width: 90%;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 12px 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.btn-pill-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0284c7;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 13px 28px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(2, 132, 199, 0.35);
+  transition: all 0.3s ease;
+}
+
+.btn-pill-primary:hover {
+  background: #0369a1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(2, 132, 199, 0.45);
+}
+
+.btn-pill-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #092a5e !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 50px;
+  border: 1.5px solid #cbd5e1;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+.btn-pill-secondary:hover {
+  border-color: #0284c7;
+  color: #0284c7 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(2, 132, 199, 0.15);
+}
+
+/* Trust Indicators Row */
+.hero-trust-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 8px 16px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+.trust-icon-pill {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(2, 132, 199, 0.15);
+  color: #0284c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.trust-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #092a5e;
+  line-height: 1.2;
+}
+
+.trust-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+@media (max-width: 992px) {
+  .hero-content {
+    max-width: 85%;
+    padding: 15% 5%;
+  }
+
+  .hero-title {
+    font-size: 2.8rem;
+  }
+}
 
 @media (max-width: 768px) {
   .hero {
     height: auto;
     margin: 10px;
     border-radius: 20px;
-    padding: 20px;
+    padding: 20px 10px;
     background-attachment: scroll;
   }
 
   .hero-content {
-    max-width: 90%;
-    padding: 15% 5%;
+    max-width: 100%;
+    padding: 15% 5% 5% 5%;
   }
 
-  .hero h1 {
-    font-size: 2.5rem;
-    text-align: center;
+  .hero-title {
+    font-size: 2.2rem;
   }
 
-
-}
-
-@media (max-width: 480px) {
-  .hero h1 {
-    font-size: 2rem;
+  .hero-description {
+    font-size: 0.95rem;
+    max-width: 100%;
   }
 
-  .hero-content {
-    padding: 20% 5%;
+  .hero-trust-indicators {
+    flex-direction: column;
+    gap: 12px;
   }
 }

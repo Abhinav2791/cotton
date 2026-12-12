@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b48" />
+      <stop offset="50%" stop-color="#1b4965" />
+      <stop offset="100%" stop-color="#2c698d" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="rgba(110, 198, 255, 0.25)" />
+      <stop offset="100%" stop-color="rgba(15, 43, 72, 0)" />
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2536" />
+      <stop offset="100%" stop-color="#0e1724" />
+    </linearGradient>
+    <linearGradient id="skinGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0a97a" />
+      <stop offset="100%" stop-color="#c88b5a" />
+    </linearGradient>
+    <linearGradient id="tieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <filter id="shadow1" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="400" height="480" rx="16" fill="url(#bgGrad1)" />
+  <rect width="400" height="480" rx="16" fill="url(#glow1)" />
+
+  <!-- Subtle Medical / Cotton geometric backdrop lines -->
+  <circle cx="200" cy="180" r="140" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2" />
+  <circle cx="200" cy="180" r="170" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1.5" stroke-dasharray="6,6" />
+
+  <!-- Person Group -->
+  <g filter="url(#shadow1)">
+    <!-- Shoulders / Suit Jacket -->
+    <path d="M 90 480 L 105 340 L 160 300 L 200 330 L 240 300 L 295 340 L 310 480 Z" fill="url(#suitGrad)" />
+
+    <!-- Lapels -->
+    <path d="M 135 320 L 175 420 L 195 420 L 165 305 Z" fill="#24334a" />
+    <path d="M 265 320 L 225 420 L 205 420 L 235 305 Z" fill="#24334a" />
+
+    <!-- Shirt Collar & V -->
+    <polygon points="175,305 200,355 225,305" fill="#f8fafc" />
+    <polygon points="185,305 200,325 215,305" fill="#e2e8f0" />
+
+    <!-- Silk Tie -->
+    <path d="M 194 325 L 206 325 L 209 390 L 200 440 L 191 390 Z" fill="url(#tieGrad)" />
+    <!-- Tie Knot -->
+    <polygon points="193,322 207,322 204,335 196,335" fill="#0369a1" />
+
+    <!-- Neck -->
+    <path d="M 175 250 L 175 315 L 225 315 L 225 250 Z" fill="url(#skinGrad1)" />
+    <!-- Neck shadow under chin -->
+    <ellipse cx="200" cy="255" rx="25" ry="10" fill="#a86e42" opacity="0.6" />
+
+    <!-- Head / Face -->
+    <path d="M 140 185 C 140 120, 260 120, 260 185 C 260 245, 235 275, 200 275 C 165 275, 140 245, 140 185 Z" fill="url(#skinGrad1)" />
+
+    <!-- Ears -->
+    <ellipse cx="138" cy="188" rx="10" ry="18" fill="#c88b5a" />
+    <ellipse cx="262" cy="188" rx="10" ry="18" fill="#c88b5a" />
+
+    <!-- Professional Hair Style -->
+    <path d="M 136 170 C 135 110, 165 95, 200 95 C 240 95, 265 115, 264 170 C 255 130, 235 115, 200 115 C 165 115, 145 130, 136 170 Z" fill="#1c1917" />
+    <!-- Sideburns -->
+    <path d="M 138 165 L 142 195 L 146 175 Z" fill="#1c1917" />
+    <path d="M 262 165 L 258 195 L 254 175 Z" fill="#1c1917" />
+
+    <!-- Eyebrows -->
+    <path d="M 160 162 Q 175 158 188 164" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 212 164 Q 225 158 240 162" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="174" cy="176" rx="8" ry="5.5" fill="#fff" />
+    <circle cx="174" cy="176" r="4" fill="#3b2f2f" />
+    <circle cx="172.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <ellipse cx="226" cy="176" rx="8" ry="5.5" fill="#fff" />
+    <circle cx="226" cy="176" r="4" fill="#3b2f2f" />
+    <circle cx="224.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <!-- Modern Executive Glasses -->
+    <rect x="156" y="167" width="34" height="20" rx="6" fill="none" stroke="#64748b" stroke-width="2.5" />
+    <rect x="210" y="167" width="34" height="20" rx="6" fill="none" stroke="#64748b" stroke-width="2.5" />
+    <path d="M 190 174 L 210 174" fill="none" stroke="#64748b" stroke-width="2.5" />
+    <path d="M 156 174 L 140 172" fill="none" stroke="#64748b" stroke-width="2" />
+    <path d="M 244 174 L 260 172" fill="none" stroke="#64748b" stroke-width="2" />
+
+    <!-- Nose -->
+    <path d="M 200 175 L 197 205 Q 200 210 205 206" fill="none" stroke="#b47b4d" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Smile / Lips -->
+    <path d="M 184 230 Q 200 242 216 230" fill="none" stroke="#965636" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 186 230 Q 200 236 214 230" fill="#f8fafc" />
+
+    <!-- Subtle Clean Beard / Shadow -->
+    <path d="M 170 235 Q 200 265 230 235 Q 200 252 170 235 Z" fill="#292524" opacity="0.15" />
+  </g>
+
+  <!-- Cotton Pin Lapel Badge -->
+  <g transform="translate(130, 350) scale(0.65)">
+    <circle cx="16" cy="16" r="16" fill="#0284c7" />
+    <path d="M16 6 C12 6 9 9 9 13 C7 13 5 15 5 17 C5 20 8 22 11 22 L21 22 C24 22 27 20 27 17 C27 15 25 13 23 13 C23 9 20 6 16 6 Z" fill="#ffffff" />
+  </g>
+
+  <!-- Title Badge Banner at Bottom -->
+  <rect x="25" y="420" width="350" height="44" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+  <text x="200" y="440" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">DR. RAJESH WARDHAN</text>
+  <text x="200" y="456" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#38bdf8" text-anchor="middle">FOUNDER &amp; MANAGING DIRECTOR</text>
+</svg>

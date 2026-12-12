@@ -1,9 +1,9 @@
 .hero {
-  background-image: url("../../assets/Maskgroup.png");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../assets/banner/blue-cotton-hero.jpg");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
-  height: 90vh;
+  height: 80vh;
   max-width: 100%;
   margin: 20px 20px;
   border-radius: 30px;
@@ -12,7 +12,7 @@
 }
 
 .hero-section {
-  padding: 8% 0 0 9.05%;
+  padding: 5% 0 0 05%;
 }
 
 .hero-section h1 {
@@ -30,20 +30,35 @@
 .card {
   border: none;
   background: transparent;
-  top: -79%;
   box-shadow: 0.5px 0.5px 10px #1e1e1e;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
 }
+
 .card h1 {
-  padding: 50px;
-  font-size: 2rem;
-  font-weight: 500;
-  font-family: "Albert Sans", sans-serif;
+  padding: 36px 24px 10px 24px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   color: #fff;
   transition: color 0.3s ease;
+  line-height: 1.35;
+  min-height: 80px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+  z-index: 2;
 }
+
 .card:hover h1 {
-  color: #111;
-  z-index: 1;
+  color: #fff;
+  z-index: 2;
+}
+
+.card .buttons {
+  margin-top: auto;
+  z-index: 2;
+  position: relative;
 }
 
 .card::after {
@@ -53,12 +68,10 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(
-    to top,
-    rgba(12, 12, 12, 0.1),
-    rgba(51, 51, 51, 0.4),
-    rgba(255, 255, 255, 0.8)
-  );
+  background: linear-gradient(to top,
+      rgba(12, 12, 12, 0.1),
+      rgba(51, 51, 51, 0.4),
+      rgba(255, 255, 255, 0.8));
   opacity: 0;
   border-radius: 40px;
   transition: opacity 0.3s ease-in-out;
@@ -70,11 +83,11 @@
 }
 
 .row {
-  margin: 10px 20px;
+  margin: 0 20px 20px 20px;
 }
 
 .user1 {
-  background-image: url("../../assets/places/villas.png");
+  background-image: url("../../assets/cotton-products/premium_rolls.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -83,7 +96,7 @@
 }
 
 .user2 {
-  background-image: url("../../assets/places/manufacturedhouses.png");
+  background-image: url("../../assets/cotton-products/premium_balls.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -92,7 +105,7 @@
 }
 
 .user3 {
-  background-image: url("../../assets/places/condos.png");
+  background-image: url("../../assets/cotton-products/premium_gauze.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -101,7 +114,7 @@
 }
 
 .user4 {
-  background-image: url("../../assets/places/factories.png");
+  background-image: url("../../assets/cotton-products/premium_basket.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -110,7 +123,7 @@
 }
 
 .commercial1 {
-  background-image: url("../../assets/places/hostels.jpg");
+  background-image: url("../../assets/cotton-products/premium_rolls.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -119,7 +132,7 @@
 }
 
 .commercial2 {
-  background-image: url("../../assets/places/factories.png");
+  background-image: url("../../assets/cotton-products/premium_balls.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -128,7 +141,7 @@
 }
 
 .commercial3 {
-  background-image: url("../../assets/places/schools.jpg");
+  background-image: url("../../assets/cotton-products/premium_gauze.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -137,7 +150,7 @@
 }
 
 .commercial4 {
-  background-image: url("../../assets/places/hostels2.jpg");
+  background-image: url("../../assets/cotton-products/premium_basket.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -146,19 +159,12 @@
 }
 
 .commercial5 {
-  background-image: url("../../assets/places/office.png");
+  background-image: url("../../assets/cotton-products/premium_rolls.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
   height: 51vh;
   border-radius: 40px;
-}
-
-.card h1 {
-  padding: 50px;
-  font-size: 2rem;
-  font-weight: 500;
-  font-family: "Albert Sans", sans-serif;
 }
 
 button {
@@ -168,13 +174,13 @@ button {
   font-size: 2.5rem;
   border-radius: 30px;
   font-weight: 500;
-  margin: 20% 0% 10% 0%;
+  margin: 25% 0% 10% 0%;
   width: 250px;
   height: 60px;
 }
 
 button i {
-  padding: 0px 0 0px 80px;
+
   font-size: 2rem;
 }
 
@@ -188,7 +194,7 @@ input[type="checkbox"] {
 
 label {
   display: flex;
-  width: 300px;
+  width: 320px;
   height: 60px;
   background-color: #333;
   border-radius: 30px;
@@ -214,7 +220,7 @@ label::before {
   position: absolute;
   top: 5px;
   left: 5px;
-  width: 140px;
+  width: 150px;
   height: 50px;
   background-color: #fff;
   border-radius: 25px;
@@ -223,7 +229,7 @@ label::before {
 }
 
 input:checked+label::before {
-  left: calc(100% - 145px);
+  left: calc(100% - 155px);
 }
 
 .left-text,
@@ -280,10 +286,42 @@ input:not(:checked)+label .left-text {
   opacity: 1;
 }
 
-.users4 {
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #fff;
+  color: #111;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
   display: flex;
-  margin-top: -35%;
-  margin-left: 30%;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.nav-arrow:hover {
+  background-color: #0284c7;
+  color: #fff;
+}
+
+.nav-arrow:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.left-arrow {
+  left: -20px;
+}
+
+.right-arrow {
+  right: -20px;
 }
 
 
@@ -320,9 +358,7 @@ input:not(:checked)+label .left-text {
     margin: 10px;
   }
 
-  .card {
-    top: -60%;
-  }
+  .card {}
 
   .card h1 {
     padding: 30px;
@@ -384,3 +420,7 @@ input:not(:checked)+label .left-text {
   }
 }
 
+section {
+  margin: 0px 0px 18%;
+
+}

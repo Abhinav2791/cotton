@@ -1,78 +1,196 @@
-<section>
-  <div class="cards-continers">
-    <div class="title">
-      <h1>Home <span>> </span>Products <span>> </span><span>{{ selectedCategory }}</span></h1>
-    </div>
+<section class="py-3 sticky-top-banner">
+  <div class="container">
+    <div class="cards-continers d-flex align-items-center justify-content-between flex-wrap p-4" style="background: linear-gradient(135deg, #092a5e 0%, #0284c7 100%); border-radius: 20px; color: #fff; box-shadow: 0 10px 30px rgba(9,42,94,0.15);">
+      <div class="title mb-3 mb-md-0">
+        <span class="text-white-50 text-uppercase fw-bold" style="font-size: 0.8rem; letter-spacing: 0.05em;">Medical Cotton Catalog</span>
+        <h2 class="text-white fw-bold mb-0 mt-1" style="font-size: 1.6rem;">
+          <i class="fa-solid fa-boxes-stacked me-2"></i> {{ selectedCategory }}
+        </h2>
+      </div>
 
-    <div class="search-container">
-      <i class="fas fa-search"></i>
-      <input [(ngModel)]="searchQuery" (keyup)="filterProducts()" type="search" placeholder="Search for Medical Equipment" class="search-input">
-      <button class="search-button">Search</button>
+      <div class="search-box-wrapper d-flex gap-2 align-items-center" style="max-width: 480px; width: 100%;">
+        <div class="position-relative flex-grow-1">
+          <i class="fas fa-search position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); z-index: 2;"></i>
+          <input [(ngModel)]="searchQuery" (keyup)="filterProducts()" type="search" placeholder="Search Cotton Rolls, Earbuds, Swabs..." class="form-control rounded-pill ps-5 py-2 border-0 shadow-sm" style="font-size: 0.92rem;">
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<div class="slideuser">
-  <div class="sidebar">
-    <h3>Category</h3>
-    <ul>
-      <li (click)="onCategorySelect('All Products')" [class.active]="selectedCategory === 'All Products'"
-        class="allproducts">
-        <img src="../../assets/medical/Group 35454.svg" alt=""> All Products
-      </li>
-      <li *ngFor="let category of categories" (click)="onCategorySelect(category.name)"
-        [class.active]="selectedCategory === category.name" class="uniqueproduct">
-        <img src="../../assets/medical/Group 35455.svg" alt=""> {{ category.name }}
-      </li>
-    </ul>
-  </div>
-
-  <div class="product-grid">
-    <div *ngFor="let product of filteredProducts" class="product-card">
-      <div class="image-wrapper">
-        <img [src]="product.imageUrl" alt="{{ product.name }}">
-        <div class="hover-content">
-          <h2>{{ product.name }}</h2>
-          <button type="button" class="btn users" data-bs-toggle="modal" data-bs-target="#exampleModal" >Contact Us</button>
+<div class="container py-4 catalog-main-container">
+  <div class="row g-4">
+    <!-- Sticky Sidebar -->
+    <div class="col-lg-3 col-md-4">
+      <div class="sidebar-box p-3 bg-white rounded-4 shadow-sm border border-light">
+        <h5 class="fw-bold mb-3 px-2 d-flex align-items-center gap-2" style="font-size: 1.05rem; color: #092a5e;">
+          <i class="fa-solid fa-filter" style="color: #0284c7;"></i> Product Categories
+        </h5>
+        <div class="list-group list-group-flush">
+          <button (click)="onCategorySelect('All Products')" [class.active]="selectedCategory === 'All Products'" class="list-group-item list-group-item-action rounded-3 mb-1 border-0 d-flex align-items-center gap-2 fw-semibold py-2">
+            <i class="fa-solid fa-layer-group"></i> All Products
+          </button>
+          <button *ngFor="let category of categories" (click)="onCategorySelect(category.name)" [class.active]="selectedCategory === category.name" class="list-group-item list-group-item-action rounded-3 mb-1 border-0 d-flex align-items-center gap-2 py-2" style="font-size: 0.9rem;">
+            <i class="fa-solid fa-chevron-right text-muted" style="font-size: 0.75rem;"></i> {{ category.name }}
+          </button>
         </div>
       </div>
     </div>
-    <div *ngIf="filteredProducts.length === 0" class="no-results">
-      <p>No products found matching your search.</p>
+
+    <!-- Product Grid -->
+    <div class="col-lg-9 col-md-8">
+      <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <span class="text-muted fw-semibold" style="font-size: 0.9rem;">Showing <strong>{{ filteredProducts.length }}</strong> products</span>
+        <div class="d-flex gap-2 align-items-center">
+          <span class="text-muted small">Sort by Price:</span>
+          <button class="btn btn-sm btn-brand-outline rounded-pill" (click)="onSortChange('asc')">Low <i class="fa-solid fa-arrow-up"></i></button>
+          <button class="btn btn-sm btn-brand-outline rounded-pill" (click)="onSortChange('desc')">High <i class="fa-solid fa-arrow-down"></i></button>
+        </div>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+        <div *ngFor="let product of filteredProducts" class="col">
+          <div class="card h-100 border-0 rounded-4 shadow-sm product-card-modern overflow-hidden">
+            <div class="position-relative overflow-hidden bg-light" style="height: 220px;" (click)="openProductDetails(product)" data-bs-toggle="modal" data-bs-target="#productDetailModal">
+              <span class="position-absolute top-0 start-0 m-3 badge rounded-pill px-3 py-2 text-white" style="z-index: 2; font-size: 0.72rem; letter-spacing: 0.03em; background: #092a5e;">
+                {{ product.category }}
+              </span>
+              <img [src]="product.imageUrl" (error)="onImgError($event)" [alt]="product.name" class="w-100 h-100 object-fit-cover product-card-img" style="transition: transform 0.5s ease;">
+              <div class="position-absolute inset-0 bg-dark bg-opacity-25 opacity-0 hover-overlay d-flex align-items-center justify-content-center transition-all">
+                <span class="btn btn-light rounded-pill btn-sm fw-bold px-3 shadow" style="color: #092a5e;">
+                  <i class="fa-solid fa-eye me-1" style="color: #0284c7;"></i> Quick View
+                </span>
+              </div>
+            </div>
+
+            <div class="card-body d-flex flex-column p-3 text-start">
+              <h6 class="fw-bold mb-1 text-truncate" [title]="product.name" style="font-size: 0.95rem; color: #092a5e;">{{ product.name }}</h6>
+              <p class="text-muted small mb-2 text-truncate-2" style="font-size: 0.82rem; min-height: 38px;">{{ product.description }}</p>
+              
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <div class="price-box">
+                  <span class="text-muted extra-small d-block" style="font-size: 0.7rem;">UNIT PRICE</span>
+                  <span class="fw-bold" style="font-size: 1.15rem; color: #0284c7;">₹{{ product.price }}</span>
+                </div>
+
+                <div class="d-flex gap-1">
+                  <!-- WhatsApp Order Direct Button -->
+                  <a [href]="getWhatsAppLink(product)" target="_blank" class="btn btn-brand-action btn-sm rounded-circle d-flex align-items-center justify-content-center" style="width: 36px; height: 36px;" title="Order via WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </a>
+                  <!-- View Details & Order Button -->
+                  <button class="btn btn-brand-primary btn-sm rounded-pill px-3 fw-semibold" (click)="openProductDetails(product)" data-bs-toggle="modal" data-bs-target="#productDetailModal" style="font-size: 0.8rem;">
+                    Details <i class="fa-solid fa-arrow-right ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div *ngIf="filteredProducts.length === 0" class="text-center py-5 bg-white rounded-4 shadow-sm border mt-3">
+        <i class="fa-solid fa-box-open text-muted fa-3x mb-3"></i>
+        <h5 class="fw-bold" style="color: #092a5e;">No products found</h5>
+        <p class="text-muted small">Try searching for a different item or select another category.</p>
+        <button class="btn btn-brand-primary rounded-pill btn-sm px-4" (click)="onCategorySelect('All Products')">View All Products</button>
+      </div>
     </div>
   </div>
 </div>
-<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLabel">Send Feedback</h5>
+
+<!-- Detailed Product Modal -->
+<div class="modal fade" id="productDetailModal" tabindex="-1" aria-labelledby="productDetailModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0 shadow-lg overflow-hidden" *ngIf="selectedProduct">
+      <div class="modal-header border-0 py-3 px-4" style="background-color: #f0f9ff;">
+        <span class="badge rounded-pill px-3 py-2" style="font-size: 0.78rem; background-color: #0284c7; color: #ffffff;">
+          <i class="fa-solid fa-circle-check me-1"></i> {{ selectedProduct.category }}
+        </span>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label for="emailInput">Your Email</label>
-          <input
-            type="email"
-            id="emailInput"
-            class="form-control"
-            [(ngModel)]="senderEmail"
-            placeholder="Enter your email"
-          />
+      <div class="modal-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-5">
+            <div class="rounded-4 overflow-hidden border bg-light shadow-sm" style="height: 280px;">
+              <img [src]="selectedProduct.imageUrl" (error)="onImgError($event)" [alt]="selectedProduct.name" class="w-100 h-100 object-fit-cover">
+            </div>
+          </div>
+          
+          <div class="col-md-7">
+            <h4 class="fw-bold mb-2" style="color: #092a5e;">{{ selectedProduct.name }}</h4>
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="h3 fw-extrabold mb-0" style="color: #0284c7;">₹{{ selectedProduct.price }}</span>
+              <span class="badge rounded-pill px-3 py-1 fw-bold" style="font-size: 0.78rem; background: rgba(2, 132, 199, 0.1); color: #0284c7;">
+                <i class="fa-solid fa-shield-halved me-1"></i> Bio-Pure IP Certified
+              </span>
+            </div>
+            
+            <p class="text-secondary small mb-3" style="line-height: 1.6;">
+              {{ selectedProduct.description }} Manufactured in ISO cleanroom environment guaranteed lint-free with maximum absorbency.
+            </p>
+
+            <!-- Quantity Counter Block (- and +) -->
+            <div class="d-flex align-items-center justify-content-between p-3 rounded-3 mb-4 border" style="background-color: #f8fafc;">
+              <div>
+                <span class="fw-bold d-block" style="font-size: 0.84rem; color: #092a5e;">Select Quantity</span>
+                <span class="text-muted extra-small" style="font-size: 0.72rem;">Adjust units to calculate price</span>
+              </div>
+
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-counter-box d-flex align-items-center rounded-pill border bg-white shadow-sm p-1">
+                  <button type="button" class="btn-qty-btn" (click)="decreaseQuantity()" aria-label="Decrease quantity">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <span class="px-3 fw-bold" style="font-size: 1rem; color: #092a5e; min-width: 32px; text-align: center;">{{ inquiryQuantity }}</span>
+                  <button type="button" class="btn-qty-btn" (click)="increaseQuantity()" aria-label="Increase quantity">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="text-end">
+                <span class="text-muted extra-small d-block" style="font-size: 0.7rem;">ESTIMATED TOTAL</span>
+                <span class="fw-extrabold" style="font-size: 1.25rem; color: #092a5e;">₹{{ selectedProduct.price * inquiryQuantity }}</span>
+              </div>
+            </div>
+
+            <h6 class="fw-bold mb-2" style="font-size: 0.85rem; color: #092a5e;">DIRECT ORDER &amp; INQUIRY OPTIONS:</h6>
+            
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <!-- WhatsApp Button -->
+              <a [href]="getWhatsAppLink(selectedProduct)" target="_blank" class="btn btn-brand-primary rounded-pill px-3 py-2 fw-bold d-inline-flex align-items-center gap-2 flex-grow-1 justify-content-center shadow-sm" style="font-size: 0.85rem;">
+                <i class="fa-brands fa-whatsapp fa-lg"></i> Order via WhatsApp
+              </a>
+
+              <!-- Email/Gmail Button -->
+              <a [href]="getGmailLink(selectedProduct)" class="btn btn-brand-outline rounded-pill px-3 py-2 fw-bold d-inline-flex align-items-center gap-2 flex-grow-1 justify-content-center shadow-sm" style="font-size: 0.85rem;">
+                <i class="fa-solid fa-envelope fa-lg"></i> Order via Email / Gmail
+              </a>
+            </div>
+
+            <!-- Inline Quick Inquiry Form -->
+            <div class="p-3 rounded-3 border" style="background-color: #f8fafc;">
+              <h6 class="fw-bold mb-2" style="font-size: 0.82rem; color: #092a5e;">SEND DIRECT OFFICIAL QUERY</h6>
+              <div class="row g-2">
+                <div class="col-6">
+                  <input type="email" class="form-control form-control-sm rounded-pill border-light" [(ngModel)]="senderEmail" placeholder="Your Email">
+                </div>
+                <div class="col-6">
+                  <input type="text" class="form-control form-control-sm rounded-pill border-light" [(ngModel)]="inquiryPhone" placeholder="Phone Number">
+                </div>
+                <div class="col-12">
+                  <input type="text" class="form-control form-control-sm rounded-pill border-light" [(ngModel)]="inquiryHospital" placeholder="Hospital / Company Name">
+                </div>
+                <div class="col-12 mt-2">
+                  <button type="button" class="btn btn-brand-primary rounded-pill btn-sm w-100 fw-bold py-2" (click)="sendProductInquiry()">
+                    Submit Official Query <i class="fa-solid fa-paper-plane ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="form-group mt-3">
-          <label for="feedbackInput">Your Feedback</label>
-          <textarea
-            id="feedbackInput"
-            class="form-control"
-            [(ngModel)]="feedbackMessage"
-            placeholder="Enter your feedback"
-          ></textarea>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary" (click)="sendFeedback()">Send</button>
       </div>
     </div>
   </div>

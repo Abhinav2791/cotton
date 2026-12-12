@@ -1,9 +1,10 @@
-.clients{
+.clients {
   display: flex;
   margin: 0px 10%;
   justify-content: space-between;
 }
-.clients h1{
+
+.clients h1 {
   font-size: 4rem;
   color: #092A5E;
   text-wrap: nowrap;
@@ -11,28 +12,94 @@
   font-family: "Albert Sans", sans-serif;
   font-weight: 500;
 }
-.clients p{
+
+.clients p {
   max-width: 680px;
   font-size: 1rem;
   color: #092A5E;
   padding: 10px;
   font-weight: 500;
 }
-.images{
-  margin: 7% 10% 8% 9%;
-}
-.images img{
-  margin-right: 95px;
-  opacity: 0.5;
+
+.cert-badge-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 40px 10%;
 }
 
+.cert-badge {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 10px 30px 10px 10px;
+  box-shadow:
+    5px 5px 15px rgba(0, 0, 0, 0.05),
+    -5px -5px 15px rgba(255, 255, 255, 0.8),
+    inset 0px 0px 0px 2px rgba(255, 255, 255, 1);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  min-width: 240px;
+}
+
+.cert-badge:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    8px 8px 20px rgba(2, 132, 199, 0.15),
+    -8px -8px 20px rgba(255, 255, 255, 0.9),
+    inset 0px 0px 0px 2px rgba(2, 132, 199, 0.2);
+  border-color: #0284c7;
+}
+
+.badge-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0284c7, #001f3f);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+  margin-right: 18px;
+  transition: all 0.3s ease;
+}
+
+.cert-badge:hover .badge-icon {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  transform: scale(1.05);
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  font-family: "Albert Sans", sans-serif;
+  color: #092A5E;
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.badge-text span {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 3px;
+}
 
 @media (max-width: 768px) {
   .clients {
     flex-direction: column;
+    margin: 0px 5%;
     align-items: center;
     text-align: center;
-    margin: 0 5%;
   }
 
   .clients h1 {
@@ -41,20 +108,15 @@
 
   .clients p {
     font-size: 0.9rem;
-    max-width: 100%;
-    padding: 10px;
+    padding: 10px 0;
   }
 
   .images {
-    margin: 5% 5% 10% 5%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    margin: 5% 5%;
   }
 
   .images img {
-    margin: 10px 20px;
-    width: 100px;
+    max-width: 100px !important;
   }
 }
 
@@ -65,11 +127,13 @@
 
   .clients p {
     font-size: 0.85rem;
-    padding: 5px;
   }
 
   .images img {
-    width: 80px;
-    margin: 8px;
+    max-width: 80px !important;
   }
+}
+
+section {
+  margin: 0 0 40px;
 }

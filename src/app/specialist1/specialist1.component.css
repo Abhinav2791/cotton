@@ -1,132 +1,154 @@
-section {
-  background-color: #092A5E;
-  height: 70vh;
-  margin: 20px 20px;
-  border-radius: 30px;
-  color: #fff;
+.specialist-banner {
+  background-color: #0c2041;
+  border-radius: 12px;
+  margin: 40px 5%;
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 80px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.specialist-content {
+  flex: 1;
+  z-index: 2;
+  max-width: 50%;
+
+}
+
+.specialist-content h1 {
+  margin: 0;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.light-text {
+  font-weight: 300;
+  font-size: 3.5rem;
+  color: #93c5fd;
   font-family: "Albert Sans", sans-serif;
 }
 
-.specialist-details {
-  padding: 8rem 0 0 10rem;
+.bold-text {
+  font-weight: 600;
+  font-size: 4.2rem;
+  color: #ffffff;
+  font-family: "Albert Sans", sans-serif;
 }
 
-.specialist-details .buttons {
+.specialist-content p {
+  color: #60a5fa;
+  font-size: 1rem;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.specialist-actions {
   display: flex;
+  gap: 15px;
 }
 
-.specialist-details .queries {
+.outline-btn {
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+  background: transparent;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.outline-btn:hover {
+  background: #ffffff;
+  color: #0c2041;
+}
+
+.specialist-graphic {
+  position: absolute;
+  right: -5%;
+  bottom: -15%;
+  height: 120%;
+  width: 60%;
   display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  z-index: 1;
 }
 
-.specialist-details h1 {
-  font-size: 5rem;
-  text-wrap: nowrap;
-  padding-bottom: 1.8rem;
+.specialist-graphic img {
+
+  max-width: 100%;
+  object-fit: contain;
+  opacity: 1;
+  transform: translateY(-10%);
 }
 
-.specialist-details p {
-  color: #A0C2FF;
-  font-size: 0.9rem;
-  text-wrap: nowrap;
+@media (max-width: 1024px) {
+  .specialist-banner {
+    padding: 60px 40px;
+    margin: 40px 5%;
+  }
+
+  .light-text {
+    font-size: 2.8rem;
+  }
+
+  .bold-text {
+    font-size: 3.2rem;
+  }
+
+  .specialist-graphic {
+    width: 70%;
+    right: -10%;
+  }
 }
 
-.specialist-images {
-  margin-top: -4%;
-  margin-left: -12%;
-}
-
-button {
-  background-color: transparent;
-  color: #fff;
-  border-color: #fff;
-  padding: 10px 20px;
-  margin: 20px 20px 20px 0;
-  border-radius: 10px;
-}
-
-.queries h3 {
-  padding: 0 4px 0 0;
-}
-
-/* Responsive adjustments */
 @media (max-width: 768px) {
-  section {
+  .specialist-banner {
     flex-direction: column;
-    align-items: center;
+    padding: 40px 30px;
+    align-items: flex-start;
+  }
+
+  .specialist-content {
+    max-width: 100%;
+    margin-bottom: 220px;
+  }
+
+  .specialist-graphic {
+    width: 100%;
     height: auto;
-    padding: 20px;
+    right: -10%;
+    bottom: -10%;
   }
 
-  .specialist-details {
-    padding: 2rem 2rem 0 2rem;
-    text-align: center;
-  }
-
-  .specialist-details h1 {
-    font-size: 3rem;
-    padding-bottom: 1rem;
-  }
-
-  .specialist-details p {
-    font-size: 0.8rem;
-  }
-
-  .specialist-details .buttons {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .specialist-details .buttons button {
-    margin: 10px 0;
-    padding: 10px 15px;
-  }
-
-  .specialist-details .queries {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .specialist-images {
-    margin: 20px 0;
-  }
-
-  .specialist-images img {
-    width: 80%; /* Ensure image scales down */
-    height: auto;
+  .specialist-graphic img {
+    max-height: 280px;
   }
 }
 
 @media (max-width: 480px) {
-  section {
-    margin: 10px;
-    border-radius: 20px;
-    padding: 10px;
+  .light-text {
+    font-size: 2.2rem;
   }
 
-  .specialist-details {
-    padding: 1rem;
+  .bold-text {
+    font-size: 2.6rem;
   }
 
-  .specialist-details h1 {
-    font-size: 2.5rem;
-  }
-
-  .specialist-details p {
-    font-size: 0.7rem;
-  }
-
-  .specialist-details .buttons button {
-    padding: 8px 12px;
-  }
-
-  .specialist-images img {
+  .specialist-actions {
+    flex-direction: column;
+    gap: 15px;
     width: 100%;
-    margin: 0;
   }
 
-  .queries h3 {
-    font-size: 0.9rem;
+  .outline-btn {
+    text-align: center;
   }
 }

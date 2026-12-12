@@ -1,185 +1,92 @@
-.hero {
-  background-image: url("../../assets/Maskgroup.png");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: cover;
-  height: 70vh;
-  max-width: 100%;
-  margin: 20px 20px;
-  border-radius: 30px;
-  color: #fff;
-  padding: 10px 20px;
-}
-
-.hero-section {
-  padding: 8% 0 0 9.05%;
-}
-
-.hero-section h1 {
-  font-size: 3rem;
-  font-family: "Albert Sans", sans-serif;
-  font-weight: bold;
-}
-
-.hero-section p {
-  max-width: 55%;
-  font-size: 1rem;
-  padding-top: 10px;
-}
-
-.medical-title {
-  text-align: center;
-}
-
-.medical-title h1 {
-  font-size: 5rem;
-  font-weight: 500;
-  padding: 10% 0 20px 0;
-  color: #092A5E;
-  font-family: "Albert Sans", sans-serif;
-}
-
-.card {
-  position: relative;
-  border: none;
-  background: transparent;
-  margin: 30% 0% 50% 0;
+.category-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #edf2f7;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
   overflow: hidden;
-  border-radius: 20px;
-
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
-.card-image {
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 36px rgba(2, 132, 199, 0.12);
+  border-color: #bae6fd;
+}
+
+.category-img-box {
   width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 20px;
-  transition: transform 0.3s ease;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f1f5f9;
 }
 
-.card:hover .card-image {
-  transform: scale(1.05);
+.category-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-.hover-content {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
+.category-card:hover .category-img {
+  transform: scale(1.08);
+}
+
+.category-card-body {
+  padding: 22px 18px 20px 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.category-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #092a5e;
+  margin: 0 0 6px 0;
+  line-height: 1.35;
+}
+
+.category-tag {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #0284c7;
+  background: rgba(2, 132, 199, 0.08);
+  padding: 4px 12px;
+  border-radius: 30px;
+}
+
+.btn-pill-card {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  padding: 20px;
-  background: linear-gradient(30deg, rgba(9, 42, 94, 0.93) 28%, rgba(9, 42, 94, 0) 100%);
-  opacity: 0;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  transform: translateY(20px);
-}
-
-.card:hover .hover-content {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.card-title {
-  color: white;
-  font-size: 1.2rem;
-  text-wrap: nowrap;
-  font-weight: normal;
-  margin-bottom: 10px;
-  font-family: "Albert Sans", sans-serif;
-
-}
-
-.arrow-button {
-  background: white;
-  border: none;
-  border-radius: 50px;
+  gap: 8px;
+  background: #f0f9ff;
+  color: #0284c7 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
   padding: 10px 20px;
-  color: #092A5E;
-  font-size: 1rem;
+  border-radius: 50px;
+  border: 1.5px solid #bae6fd;
   cursor: pointer;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+  width: 100%;
+  margin-top: auto;
+  transition: all 0.25s ease;
 }
 
-.arrow-button:hover {
-  background: #092A5E;
-  color: white;
-}
-
-.cards {
-  margin: 10% 0%;
-}
-
-@media (max-width: 1200px) {
-  .medical-title h1 {
-    font-size: 3rem;
-    padding: 8% 0 15px 0;
-  }
-
-  .hover-content {
-    padding: 15px;
-  }
-
-  .arrow-button {
-    font-size: 1.2rem;
-    padding: 8px;
-  }
-}
-
-@media (max-width: 768px) {
-  .medical-title h1 {
-    font-size: 2.5rem;
-    padding: 6% 0 10px 0;
-  }
-
-  .card-title {
-    font-size: 1.2rem;
-  }
-
-  .arrow-button {
-    font-size: 1rem;
-    padding: 6px;
-  }
-
-  .cards {
-    margin: 15% 0;
-  }
-
-  .medical-title img {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 576px) {
-  .medical-title h1 {
-    font-size: 2rem;
-    padding: 5% 0 10px 0;
-  }
-
-  .card-title {
-    font-size: 1rem;
-  }
-
-  .arrow-button {
-    font-size: 0.9rem;
-    padding: 5px;
-  }
-
-  .cards {
-    margin: 20% 0;
-  }
-  .card{
-    margin: 0px;
-  }
-
-  .row-cols-md-3 {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-  }
-
-  .medical-title img {
-    max-width: 100%;
-  }
+.category-card:hover .btn-pill-card,
+.btn-pill-card:hover {
+  background: #0284c7;
+  color: #ffffff !important;
+  border-color: #0284c7;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
 }

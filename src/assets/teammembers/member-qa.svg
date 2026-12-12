@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a044e" />
+      <stop offset="50%" stop-color="#701a75" />
+      <stop offset="100%" stop-color="#a21caf" />
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="rgba(244, 114, 182, 0.25)" />
+      <stop offset="100%" stop-color="rgba(74, 4, 78, 0)" />
+    </radialGradient>
+    <linearGradient id="suitGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="skinGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5d0b0" />
+      <stop offset="100%" stop-color="#dfaa7f" />
+    </linearGradient>
+    <filter id="shadow4" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="480" rx="16" fill="url(#bgGrad4)" />
+  <rect width="400" height="480" rx="16" fill="url(#glow4)" />
+
+  <circle cx="200" cy="180" r="145" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2" />
+  <circle cx="200" cy="180" r="175" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1.5" stroke-dasharray="6,6" />
+
+  <g filter="url(#shadow4)">
+    <!-- Shoulders -->
+    <path d="M 90 480 L 110 345 L 155 310 L 200 340 L 245 310 L 290 345 L 310 480 Z" fill="url(#suitGrad4)" />
+
+    <!-- Silk Scarf / Lapels -->
+    <path d="M 140 325 L 180 430 L 200 430 L 165 315 Z" fill="#4c1d95" />
+    <path d="M 260 325 L 220 430 L 200 430 L 235 315 Z" fill="#4c1d95" />
+
+    <polygon points="175,315 200,365 225,315" fill="#fdf4ff" />
+
+    <!-- Neck -->
+    <path d="M 180 250 L 180 325 L 220 325 L 220 250 Z" fill="url(#skinGrad4)" />
+    <ellipse cx="200" cy="256" rx="22" ry="9" fill="#c48a5c" opacity="0.5" />
+
+    <!-- Head / Face -->
+    <path d="M 148 185 C 148 120, 252 120, 252 185 C 252 245, 230 270, 200 270 C 170 270, 148 245, 148 185 Z" fill="url(#skinGrad4)" />
+
+    <!-- Ears -->
+    <ellipse cx="145" cy="190" rx="9" ry="15" fill="#dfaa7f" />
+    <ellipse cx="255" cy="190" rx="9" ry="15" fill="#dfaa7f" />
+    <circle cx="145" cy="195" r="3.5" fill="#fef08a" />
+    <circle cx="255" cy="195" r="3.5" fill="#fef08a" />
+
+    <!-- Hair -->
+    <path d="M 140 170 C 138 95, 170 85, 200 85 C 235 85, 262 95, 260 170 C 265 220, 270 260, 268 310 C 256 260, 245 210, 245 160 C 240 120, 220 105, 200 105 C 175 105, 160 120, 155 160 C 155 210, 144 260, 132 310 C 130 260, 135 220, 140 170 Z" fill="#18181b" />
+
+    <!-- Eyebrows -->
+    <path d="M 165 164 Q 178 158 188 164" fill="none" stroke="#27272a" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 212 164 Q 222 158 235 164" fill="none" stroke="#27272a" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="176" cy="176" rx="7.5" ry="5.5" fill="#fff" />
+    <circle cx="176" cy="176" r="4" fill="#292524" />
+    <circle cx="174.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <ellipse cx="224" cy="176" rx="7.5" ry="5.5" fill="#fff" />
+    <circle cx="224" cy="176" r="4" fill="#292524" />
+    <circle cx="222.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <!-- Nose -->
+    <path d="M 200 175 L 198 205 Q 200 209 204 206" fill="none" stroke="#c08658" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Smile -->
+    <path d="M 186 230 Q 200 242 214 230" fill="none" stroke="#be185d" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 187 230 Q 200 236 213 230" fill="#f472b6" opacity="0.6" />
+  </g>
+
+  <!-- Title Badge Banner at Bottom -->
+  <rect x="25" y="420" width="350" height="44" rx="8" fill="rgba(74, 4, 78, 0.9)" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+  <text x="200" y="440" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">DR. PRIYA NAMBIAR</text>
+  <text x="200" y="456" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#f472b6" text-anchor="middle">HEAD OF REGULATORY &amp; BIO-SAFETY</text>
+</svg>

@@ -1,8 +1,8 @@
 <section>
   <div class="users">
     <div class="gallery">
-      <h1>Our Project</h1>
-      <h1>Gallery</h1>
+      <h1>Our Production</h1>
+      <h1>& Quality Gallery</h1>
     </div>
     <div>
 
@@ -20,10 +20,14 @@
             <h2>{{ image.title }}</h2>
           </div>
 
-          <button *ngIf="i === 0" class="arrow left-arrow" (click)="prev()" [disabled]="isPrevDisabled()">←</button>
+          <button *ngIf="i === 0" class="arrow left-arrow" (click)="prev()" [disabled]="isPrevDisabled()">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
 
 
-          <button *ngIf="i === 2" class="arrow right-arrow" (click)="next()" [disabled]="isNextDisabled()">→</button>
+          <button *ngIf="i === 2" class="arrow right-arrow" (click)="next()" [disabled]="isNextDisabled()">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
         </div>
       </div>
     </div>

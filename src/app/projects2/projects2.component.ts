@@ -10,12 +10,12 @@ export class Projects2Component {
 
   // Array of images with titles for the gallery
   galleryImages = [
-    { src: '../../assets/projects/Layer 1 (2).png', title: 'karimnagar' },
-    { src: '../../assets/projects/Layer 2 (1).png', title: 'Odisha' },
-    { src: '../../assets/projects/Layer 3.png', title: 'Rajahmundry' },
-    { src: '../../assets/projects/Layer 4 (1).png', title: 'kakinada' },
-    { src: '../../assets/projects/Layer 6.png', title: 'Visakhapatnam' },
-    { src: '../../assets/projects/users.jpeg', title: 'Srikakulam' }
+    { src: 'assets/cotton-products/gallery_cotton_wool_1791628193320.jpg', title: 'Absorbent Cotton Wool IP' },
+    { src: 'assets/cotton-products/gallery_medical_earbuds_1791628207084.jpg', title: 'Sterile Medical Earbuds' },
+    { src: 'assets/cotton-products/gallery_gauze_swabs_1791628221329.jpg', title: 'Surgical Gauze Swabs' },
+    { src: 'assets/cotton-products/gallery_cotton_balls_1791628235697.jpg', title: 'Sterile Cotton Balls' },
+    { src: 'assets/cotton-products/gallery_dental_rolls_1791628249725.jpg', title: 'Dental Isolation Rolls' },
+    { src: 'assets/cotton-products/zigzag_pure_pleats_new.jpg', title: 'Zig-Zag Pure Pleats' }
   ];
 
   private interval: any;

@@ -10,8 +10,8 @@ import { ConstructionComponent } from './construction/construction.component';
 const routes: Routes = [
   { path: '', redirectTo: '/welcome', pathMatch: 'full' },
   { path: 'welcome', component: WelcomeComponent },
-  { path: 'construction', component: ConstructionComponent },
-  { path: 'interior', component: InteriorComponent },
+  { path: 'medicalcotton', component: ConstructionComponent },
+  { path: 'earbuds', component: InteriorComponent },
   { path: 'medical', component: MedicalComponent },
   { path: 'farms', component: FarmsComponent },
   { path: 'category/:categoryName', component: CategoriesComponent },

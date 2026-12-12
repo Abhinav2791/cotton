@@ -11,18 +11,18 @@ export class Cardbanner1Component {
   isDragging = false;
 
   residentialCards = [
-    { title: 'Villas', class: 'user1', showExplore: true, button: 'Explore' },
-    { title: 'Guesthouse', class: 'user2', showExplore: false, button: 'Explore' },
-    { title: 'Apartments', class: 'user3', showExplore: false, button: 'Explore' },
-    { title: 'Landscape Pool', class: 'user4', showExplore: false, button: 'Explore' }
+    { title: 'Wooden Swabs (6-Inch)', class: 'user1', showExplore: true, button: 'Explore' },
+    { title: 'Diagnostic Swabs (50 Pcs)', class: 'user2', showExplore: false, button: 'Explore' },
+    { title: 'Povidone-Iodine Swabsticks', class: 'user3', showExplore: false, button: 'Explore' },
+    { title: 'Alcohol Prep Swabs (200 Pcs)', class: 'user4', showExplore: false, button: 'Explore' }
   ];
 
   commercialCards = [
-    { title: 'Hospitals', class: 'commercial1', showExplore: true, button: 'Explore' },
-    { title: 'Factories', class: 'commercial2', showExplore: false, button: 'Explore' },
-    { title: 'Schools', class: 'commercial3', showExplore: false, button: 'Explore' },
-    { title: 'Hotels', class: 'commercial4', showExplore: false, button: 'Explore' },
-    { title: 'Offices', class: 'commercial5', showExplore: false, button: 'Explore' }
+    { title: 'Sterile Earbuds (100 Pcs)', class: 'commercial1', showExplore: true, button: 'Explore' },
+    { title: 'Double-Tipped Buds (Jar 200)', class: 'commercial2', showExplore: false, button: 'Explore' },
+    { title: 'Baby Safety Contoured Buds', class: 'commercial3', showExplore: false, button: 'Explore' },
+    { title: 'ENT Precision Pointed Swabs', class: 'commercial4', showExplore: false, button: 'Explore' },
+    { title: 'Flexible Shaft Medical Buds', class: 'commercial5', showExplore: false, button: 'Explore' }
   ];
 
   toggleCategory(event: Event) {

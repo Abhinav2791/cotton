@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e" />
+      <stop offset="50%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <radialGradient id="glow5" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="rgba(56, 189, 248, 0.25)" />
+      <stop offset="100%" stop-color="rgba(12, 74, 110, 0)" />
+    </radialGradient>
+    <linearGradient id="labJacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="skinGrad5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8b288" />
+      <stop offset="100%" stop-color="#c98a58" />
+    </linearGradient>
+    <filter id="shadow5" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="480" rx="16" fill="url(#bgGrad5)" />
+  <rect width="400" height="480" rx="16" fill="url(#glow5)" />
+
+  <circle cx="200" cy="180" r="145" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2" />
+  <circle cx="200" cy="180" r="175" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1.5" stroke-dasharray="6,6" />
+
+  <g filter="url(#shadow5)">
+    <!-- Shoulders -->
+    <path d="M 90 480 L 105 340 L 160 300 L 200 330 L 240 300 L 295 340 L 310 480 Z" fill="url(#labJacketGrad)" />
+    <!-- Lapels -->
+    <path d="M 135 320 L 175 425 L 195 425 L 165 305 Z" fill="#475569" />
+    <path d="M 265 320 L 225 425 L 205 425 L 235 305 Z" fill="#475569" />
+
+    <!-- Crisp White Collar -->
+    <polygon points="175,305 200,360 225,305" fill="#f8fafc" />
+
+    <!-- Modern Cyan Tie -->
+    <path d="M 194 328 L 206 328 L 208 395 L 200 440 L 192 395 Z" fill="#0284c7" />
+    <polygon points="193,325 207,325 204,338 196,338" fill="#0369a1" />
+
+    <!-- Neck -->
+    <path d="M 175 250 L 175 315 L 225 315 L 225 250 Z" fill="url(#skinGrad5)" />
+    <ellipse cx="200" cy="255" rx="25" ry="10" fill="#a86e42" opacity="0.5" />
+
+    <!-- Head / Face -->
+    <path d="M 142 185 C 142 120, 258 120, 258 185 C 258 245, 235 275, 200 275 C 165 275, 142 245, 142 185 Z" fill="url(#skinGrad5)" />
+
+    <!-- Ears -->
+    <ellipse cx="140" cy="188" rx="9" ry="17" fill="#c98a58" />
+    <ellipse cx="260" cy="188" rx="9" ry="17" fill="#c98a58" />
+
+    <!-- Hair -->
+    <path d="M 138 165 C 138 100, 168 90, 200 90 C 235 90, 262 100, 262 165 C 255 125, 230 108, 200 108 C 168 108, 145 125, 138 165 Z" fill="#262626" />
+
+    <!-- Eyebrows -->
+    <path d="M 160 162 Q 175 156 188 162" fill="none" stroke="#262626" stroke-width="4" stroke-linecap="round" />
+    <path d="M 212 162 Q 225 156 240 162" fill="none" stroke="#262626" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="174" cy="176" rx="8" ry="5.5" fill="#fff" />
+    <circle cx="174" cy="176" r="4" fill="#292524" />
+    <circle cx="172.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <ellipse cx="226" cy="176" rx="8" ry="5.5" fill="#fff" />
+    <circle cx="226" cy="176" r="4" fill="#292524" />
+    <circle cx="224.5" cy="174.5" r="1.5" fill="#fff" />
+
+    <!-- Modern Wire Glasses -->
+    <circle cx="174" cy="176" r="14" fill="none" stroke="#0ea5e9" stroke-width="2" />
+    <circle cx="226" cy="176" r="14" fill="none" stroke="#0ea5e9" stroke-width="2" />
+    <path d="M 188 176 L 212 176" fill="none" stroke="#0ea5e9" stroke-width="2" />
+    <path d="M 160 176 L 140 172" fill="none" stroke="#0ea5e9" stroke-width="2" />
+    <path d="M 240 176 L 260 172" fill="none" stroke="#0ea5e9" stroke-width="2" />
+
+    <!-- Nose -->
+    <path d="M 200 175 L 197 206 Q 200 211 205 207" fill="none" stroke="#b37648" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Smile -->
+    <path d="M 183 232 Q 200 244 217 232" fill="none" stroke="#99582a" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 185 232 Q 200 238 215 232" fill="#f8fafc" />
+  </g>
+
+  <!-- Title Badge Banner at Bottom -->
+  <rect x="25" y="420" width="350" height="44" rx="8" fill="rgba(12, 74, 110, 0.9)" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+  <text x="200" y="440" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">DR. VIKRAM MALHOTRA</text>
+  <text x="200" y="456" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#7dd3fc" text-anchor="middle">LEAD BIOMATERIALS &amp; SWAB ENGINEER</text>
+</svg>
